@@ -5,7 +5,7 @@
   "size": 2,
   "health": 250,
   "hasPower": true,
-  "powerProduction": 0.2083333333333333,
+  "powerProduction": 0.8333333333333333,
   "attribute": "wind",
   "displayEfficiencyScale": 1,
   "minEfficiency": -1,

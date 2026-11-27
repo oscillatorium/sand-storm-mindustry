@@ -51,9 +51,26 @@
     }
   },
   "requirements": [
-    {"item": "sand-fabric", "amount": 30},
-    {"item": "fossil", "amount": 20}
+    {"item": "fossil", "amount": 25},
+    {"item": "sand-fabric", "amount": 50}
   ],
   "category": "turret",
-  "research": "desert-gun"
-}
+  "research": {
+    "parent": "desert-gun",
+    "requirements": [
+      {"item": "fossil", "amount": 250},
+      {"item": "sand-fabric", "amount": 500}
+    ],
+    "objectives": [
+      {
+        "type": "onSector",
+        "preset": "SandStorm"
+      }
+    ]
+  },
+  "squareSprite": false,
+  "drawer": {
+    "type": "DrawTurret",
+    "basePrefix": "sand-stormv2-"
+  }
+}

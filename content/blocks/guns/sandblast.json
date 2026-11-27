@@ -4,7 +4,7 @@
   "description": "тест.",
   "size": 1,
   "health": 50,
-  "range": 120,
+  "range": 80,
   "reload": 6,
   "targetGround": true,
   "targetAir": false,
@@ -14,9 +14,9 @@
     "shots": 3,
     "shotDelay": 0,
     "barrels": [
-      0, 0, -30,
+      0, 0, -20,
       0, 0, 0,
-      0, 0, 30
+      0, 0, 20
     ]
   },
   "ammoTypes": {
@@ -24,27 +24,27 @@
       "type": "BasicBulletType",
       "damage": 0,
       "speed": 10,
-      "lifetime": 12,
+      "lifetime": 8,
       "hitSize": 8,
       "pierce": true,
-      "pierceCap": -1,
+      "pierceCap": 5,
       "knockback": 2.5,
       "width": 8,
       "height": 8,
       "sprite": "clear",
-      "frontColor": "e8d174",
-      "backColor": "e8d174",
+      "frontColor": "00000000",
+      "backColor": "00000000",
       "shootEffect": {
         "type": "ParticleEffect",
-        "particles": 6,
+        "particles": 10,
         "lifetime": 35,
-        "length": 120,
+        "length": 80,
         "baseLength": 10,
         "sizeFrom": 1,
         "sizeTo": 5,
         "colorFrom": "e8d174",
         "colorTo": "e8d17400",
-        "cone": 30
+        "cone": 20
       },
       "hitEffect": "none",
       "despawnEffect": "none"

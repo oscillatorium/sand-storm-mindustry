@@ -7,7 +7,7 @@
   "range": 80,
   "reload": 6,
   "targetGround": true,
-  "targetAir": false,
+  "targetAir": true,
   "shootSound": "spray",
   "shoot": {
     "type": "ShootBarrel",
@@ -37,8 +37,8 @@
       "shootEffect": {
         "type": "ParticleEffect",
         "particles": 5,
-        "lifetime": 35,
-        "length": 60,
+        "lifetime": 20,
+        "length": 85,
         "baseLength": 10,
         "sizeFrom": 1,
         "sizeTo": 4,

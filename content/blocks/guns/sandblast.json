@@ -14,9 +14,9 @@
     "shots": 3,
     "shotDelay": 0,
     "barrels": [
-      0, 0, -15,
+      0, 0, -20,
       0, 0, 0,
-      0, 0, 15
+      0, 0, 20
     ]
   },
   "ammoTypes": {
@@ -24,8 +24,9 @@
       "type": "BasicBulletType",
       "damage": 0,
       "speed": 10,
+      "ammoMultiplier": 15,
       "lifetime": 8,
-      "hitSize": 4,
+      "hitSize": 6,
       "pierce": true,
       "pierceCap": 5,
       "knockback": 2.5,

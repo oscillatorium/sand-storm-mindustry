@@ -1,9 +1,9 @@
 {
   "type": "ItemTurret",
-  "name": "Ъandblast",
+  "name": "Sandblast",
   "description": "тест.",
-  "size": 2,
-  "health": 300,
+  "size": 1,
+  "health": 50,
   "range": 120,
   "reload": 6,
   "targetGround": true,
@@ -40,8 +40,8 @@
         "lifetime": 25,
         "length": 40,
         "baseLength": 10,
-        "sizeFrom": 8,
-        "sizeTo": 2,
+        "sizeFrom": 2,
+        "sizeTo": 6,
         "colorFrom": "e8d174",
         "colorTo": "e8d17400",
         "cone": 60
@@ -69,18 +69,18 @@
         "lifetime": 30,
         "length": 50,
         "baseLength": 12,
-        "sizeFrom": 10,
-        "sizeTo": 3,
+        "sizeFrom": 2,
+        "sizeTo": 6,
         "colorFrom": "aa4444",
         "colorTo": "aa444400",
-        "cone": 60
+        "cone": 30
       },
       "hitEffect": "none",
       "despawnEffect": "none"
     }
   },
   "requirements": [
-    {"item": "sand", "amount": 30},
+    {"item": "sand-fabric", "amount": 30},
     {"item": "fossil", "amount": 20}
   ],
   "category": "turret",

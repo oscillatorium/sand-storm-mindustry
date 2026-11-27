@@ -4,7 +4,7 @@
   "description": "тест.",
   "size": 1,
   "health": 50,
-  "range": 80,
+  "range": 60,
   "reload": 6,
   "targetGround": true,
   "targetAir": false,
@@ -14,9 +14,9 @@
     "shots": 3,
     "shotDelay": 0,
     "barrels": [
-      0, 0, -20,
+      0, 0, -15,
       0, 0, 0,
-      0, 0, 20
+      0, 0, 15
     ]
   },
   "ammoTypes": {
@@ -36,15 +36,15 @@
       "backColor": "00000000",
       "shootEffect": {
         "type": "ParticleEffect",
-        "particles": 10,
+        "particles": 5,
         "lifetime": 35,
-        "length": 80,
+        "length": 60,
         "baseLength": 10,
         "sizeFrom": 1,
-        "sizeTo": 5,
-        "colorFrom": "e8d174",
+        "sizeTo": 4,
+        "colorFrom": "e8d17440",
         "colorTo": "e8d17400",
-        "cone": 20
+        "cone": 15
       },
       "hitEffect": "none",
       "despawnEffect": "none"

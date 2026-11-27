@@ -1,0 +1,84 @@
+{
+  "type": "ItemTurret",
+  "name": "Sandshooter",
+  "description": "Fires a high-pressure stream of abrasive sand or hematite. Requires power to operate.",
+  "size": 2,
+  "health": 500,
+  "reload": 2,
+  "range": 125,
+  "rotateSpeed": 1.5,
+  "targetAir": true,
+  "targetGround": true,
+  "shootCone": 60,
+  "inaccuracy": 3,
+  "shootSound": "spray",
+  "ammoPerShot": 1,
+  "outlineIcon": false,
+  "trackingRange": 200,
+  "hasPower": true,
+  "hasItems": true,
+  "maxAmmo": 60,
+  "consumes": {
+    "power": 0.8333333333333333
+  },
+  "ammoTypes": {
+    "sand": {
+      "type": "BasicBulletType",
+      "damage": 5,
+      "buildingDamageMultiplier": 1.4,
+      "knockback": 3,
+      "speed": 10,
+      "lifetime": 12.5,
+      "ammoMultiplier": 15,
+      "frontColor": "f4e8aa",
+      "backColor": "e4d599",
+      "width": 4,
+      "height": 9,
+      "armorMultiplier": 0.6,
+      "hitEffect": "hitBulletSmall",
+      "despawnEffect": "hitBulletSmall"
+    },
+    "sand-stormv2-hematite": {
+      "type": "BasicBulletType",
+      "damage": 10,
+      "buildingDamageMultiplier": 1.6,
+      "knockback": 5,
+      "speed": 10,
+      "rangeChange": 125,
+      "lifetime": 25,
+      "ammoMultiplier": 30,
+      "frontColor": "FF7744FF",
+      "backColor": "DD5533FF",
+      "width": 4,
+      "height": 9,
+      "armorMultiplier": 0.4,
+      "hitEffect": "hitBulletSmall",
+      "despawnEffect": "hitBulletSmall"
+    }
+  },
+  "requirements": [
+    {"item": "fossil", "amount": 25},
+    {"item": "sand-fabric", "amount": 50},
+    {"item": "pyrit", "amount": 50}
+  ],
+  "category": "turret",
+  "research": {
+    "parent": "sandblast",
+    "requirements": [
+      {"item": "fossil", "amount": 250},
+      {"item": "sand-fabric", "amount": 500},
+      {"item": "pyrit", "amount": 500}
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "gate"
+      }
+    ]
+  },
+  "squareSprite": false,
+  "drawer": {
+    "type": "DrawTurret",
+    "basePrefix": "sand-stormv2-"
+  }
+}

@@ -4,7 +4,7 @@
   "description": "тест.",
   "size": 1,
   "health": 50,
-  "range": 60,
+  "range": 80,
   "reload": 6,
   "targetGround": true,
   "targetAir": false,
@@ -42,7 +42,7 @@
         "baseLength": 10,
         "sizeFrom": 1,
         "sizeTo": 4,
-        "colorFrom": "e8d17440",
+        "colorFrom": "e8d17488",
         "colorTo": "e8d17400",
         "cone": 15
       },

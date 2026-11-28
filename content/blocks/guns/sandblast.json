@@ -5,7 +5,7 @@
   "size": 1,
   "health": 250,
   "range": 80,
-  "reload": 6,
+  "reload": 12,
   "targetGround": true,
   "targetAir": true,
   "shootSound": "spray",
@@ -18,7 +18,8 @@
     "shotDelay": 0,
     "barrels": [
       0, 0, -20,
-      0, 0, 0,
+      0, 0, -10,
+      0, 0, 10,
       0, 0, 20
     ]
   },
@@ -27,14 +28,16 @@
       "type": "BasicBulletType",
       "damage": 0,
       "speed": 2.5,
-      "ammoMultiplier": 15,
+      "ammoMultiplier": 10,
       "lifetime": 32,
       "hitSize": 6,
       "pierce": true,
-      "pierceCap": 5,
+      "pierceCap": 2,
       "knockback": 0.5,
-      "width": 8,
-      "height": 8,
+      "status": "slow",
+      "statusDuration": 3,
+      "width": 6,
+      "height": 6,
       "sprite": "clear",
       "frontColor": "00000000",
       "backColor": "00000000",
@@ -48,7 +51,8 @@
         "sizeTo": 4,
         "colorFrom": "F7CBA4CC",
         "colorTo": "F7CBA400",
-        "cone": 15
+        "cone": 15,
+        "lightOpacity": 0
       },
       "hitEffect": "none",
       "despawnEffect": "none"

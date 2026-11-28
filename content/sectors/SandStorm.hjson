@@ -7,7 +7,16 @@
   alwaysUnlocked: false,
   addStartingItems: false,
   overrideLaunchDefaults:false,
-  noLighting:true,
+  noLighting: true,
+  "rules": {
+    "weather": [
+      {
+        "weather": "sandstorm",
+        "intensity": 1.0,
+        "always": true
+      }
+    ]
+  },
   research: {
   parent: fresh-and-new
 objectives: [

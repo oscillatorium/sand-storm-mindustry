@@ -9,15 +9,23 @@
   "addStartingItems": false,
   "overrideLaunchDefaults":false,
   "noLighting":true,
+  "rules": {
+    "weather": [
+      {
+        "weather": "sandstorm",
+        "intensity": 1.0,
+        "always": true
+      }
+    ]
+  }, 
   research: {
   parent: gate
-objectives: [
-    {
-      type: SectorComplete 
-      preset: gate
-    }
-  ]
-}
-
+    objectives: [
+      {
+        type: SectorComplete 
+        preset: gate
+      }
+    ]
+  }
 }
 

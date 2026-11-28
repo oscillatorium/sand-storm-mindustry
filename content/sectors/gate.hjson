@@ -9,6 +9,15 @@
   "addStartingItems": false,
   "overrideLaunchDefaults":false,
   "noLighting":true,
+  "rules": {
+    "weather": [
+      {
+        "weather": "sand-stormv2-heat-mirage",
+        "intensity": 1.0,
+        "always": true
+      }
+    ]
+  }, 
   research: {
   parent: geno-base
 objectives: [

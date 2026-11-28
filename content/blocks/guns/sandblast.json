@@ -79,7 +79,7 @@
   },
   "squareSprite": false,
   "drawer": {
-    "type": "DrawTurret"!
+    "type": "DrawTurret",
     "basePrefix": "sand-stormv2-",
     "parts": [
       {

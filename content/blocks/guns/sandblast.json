@@ -9,8 +9,9 @@
   "targetGround": true,
   "targetAir": true,
   "shootSound": "spray",
-  "recoil": 0,
+  "recoil": 0.125,
   "outlineColor": "402000",
+  "shootY": -2,
   "shoot": {
     "type": "ShootBarrel",
     "shots": 3,
@@ -40,10 +41,10 @@
       "shootEffect": {
         "type": "ParticleEffect",
         "particles": 5,
-        "lifetime": 20,
+        "lifetime": 40,
         "length": 100,
         "baseLength": 10,
-        "sizeFrom": 2,
+        "sizeFrom": 1,
         "sizeTo": 4,
         "colorFrom": "F7CBA4CC",
         "colorTo": "F7CBA400",
@@ -82,7 +83,7 @@
         "x": -2.25,
         "y": 0,
         "progress": "warmup",
-        "moveRot": -20,
+        "moveRot": 20,
         "under": false
       },
       {
@@ -91,7 +92,7 @@
         "x": 2.25,
         "y": 0,
         "progress": "warmup",
-        "moveRot": 20,
+        "moveRot": -20,
         "under": false
       }
     ]

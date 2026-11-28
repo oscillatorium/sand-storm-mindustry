@@ -9,7 +9,7 @@
   "targetGround": true,
   "targetAir": true,
   "shootSound": "none",
-  "loopSound": "pulverize",
+  "loopSound": "loopSpray",
   "recoil": 0.0625,
   "outlineColor": "402000",
   "shootY": 2,
@@ -79,7 +79,7 @@
   },
   "squareSprite": false,
   "drawer": {
-    "type": "DrawTurret",
+    "type": "DrawTurret"!
     "basePrefix": "sand-stormv2-",
     "parts": [
       {

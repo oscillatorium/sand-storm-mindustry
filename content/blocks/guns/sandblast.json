@@ -9,6 +9,8 @@
   "targetGround": true,
   "targetAir": true,
   "shootSound": "spray",
+  "recoil": 0,
+  "outlineColor": "402000",
   "shoot": {
     "type": "ShootBarrel",
     "shots": 3,
@@ -64,7 +66,7 @@
     ],
     "objectives": [
       {
-        "type": "onSector",
+        "type": "OnSector",
         "preset": "SandStorm"
       }
     ]
@@ -72,6 +74,26 @@
   "squareSprite": false,
   "drawer": {
     "type": "DrawTurret",
-    "basePrefix": "sand-stormv2-"
+    "basePrefix": "sand-stormv2-",
+    "parts": [
+      {
+        "type": "RegionPart",
+        "suffix": "-left",
+        "x": -2.25,
+        "y": 0,
+        "progress": "warmup",
+        "moveRot": -20,
+        "under": false
+      },
+      {
+        "type": "RegionPart",
+        "suffix": "-right",
+        "x": 2.25,
+        "y": 0,
+        "progress": "warmup",
+        "moveRot": 20,
+        "under": false
+      }
+    ]
   }
-}
+}

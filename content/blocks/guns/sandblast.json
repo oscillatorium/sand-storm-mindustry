@@ -11,7 +11,7 @@
   "shootSound": "spray",
   "recoil": 0.125,
   "outlineColor": "402000",
-  "shootY": -2,
+  "shootY": 2,
   "shoot": {
     "type": "ShootBarrel",
     "shots": 3,
@@ -26,9 +26,9 @@
     "sand": {
       "type": "BasicBulletType",
       "damage": 0,
-      "speed": 10,
+      "speed": 2.5,
       "ammoMultiplier": 15,
-      "lifetime": 8,
+      "lifetime": 32,
       "hitSize": 6,
       "pierce": true,
       "pierceCap": 5,
@@ -40,7 +40,7 @@
       "backColor": "00000000",
       "shootEffect": {
         "type": "ParticleEffect",
-        "particles": 5,
+        "particles": 4,
         "lifetime": 40,
         "length": 100,
         "baseLength": 10,

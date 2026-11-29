@@ -1,15 +1,16 @@
 {
   "type": "ItemTurret",
   "name": "Crimtane",
-  "description": "Detonates quartzite on impact, creating a small explosion that damages enemies.",
+  "description": "Detonates quartzinite on impact, creating a small explosion that damages enemies.",
   "size": 1,
   "health": 300,
   "range": 40,
-  "reload": 60,
+  "reload": 120,
   "targetGround": true,
   "targetAir": true,
   "shootSound": "shootFuse",
-  "recoil": 0,
+  "shootSoundVolume": 0.25,
+  "recoil": 1,
   "outlineColor": "402000",
   "shootY": 2,
   "ammoTypes": {
@@ -17,12 +18,14 @@
       "type": "ShrapnelBulletType",
       "length": 40,
       "damage": 75,
-      "width": 6,
+      "serrationWidth": 6,
+      "serrations": 10,
       "pierce": true,
       "fromColor": "FF7744FF",
       "toColor": "DD5533FF",
       "status": "blasted",
       "statusDuration": 300,
+      "shootEffect": "none",
       "hitSound": "none",
       "hitEffect": "none"
     }
@@ -47,19 +50,21 @@
       {
         "type": "RegionPart",
         "suffix": "-left",
-        "x": -2.25,
+        "x": -2.5,
         "y": 0,
-        "progress": "warmup",
-        "moveRot": 20,
+        "moveX": 1.25,
+        "moveY": 2.5,
+        "progress": "reload",
         "under": false
       },
       {
         "type": "RegionPart",
         "suffix": "-right",
-        "x": 2.25,
+        "x": 2.5,
         "y": 0,
-        "progress": "warmup",
-        "moveRot": -20,
+        "moveX": -1.25,
+        "moveY": 2.5,
+        "progress": "reload",
         "under": false
       }
     ]

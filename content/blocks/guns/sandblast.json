@@ -2,6 +2,8 @@
   "type": "ItemTurret",
   "name": "Sandblast",
   "description": "Fires clouds of sand, knocking the enemy back.",
+  "ammoPerShot": 1,
+  "maxAmmo": 20,
   "size": 1,
   "health": 250,
   "range": 80,

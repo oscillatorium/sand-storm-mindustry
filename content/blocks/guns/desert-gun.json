@@ -1,35 +1,34 @@
 {
   "type": "ItemTurret",
-  "name": "Desert gun",
+  "name": "Desert Gun",
   "description": "The initial gun is not bad but quickly loses its relevance.",
   "targetAir": false,
   "targetGround": true,
   "size": 1,
-  "health": 220,
+  "health": 100,
   "outlineIcon": false,
   "reload": 60,
   "rotateSpeed": 20,
   "shoot": {
     "type": "ShootPattern",
-    "shots": 4
+    "shots": 3
   },
   "inaccuracy": 5,
-  "range": 130,
+  "range": 100,
   "ammoTypes": {
     "fossil": {
       "damage": 15,
       "ammoMultiplier": 1,
-      "lifetime": 28,
-      "speed": 5,
+      "lifetime": 40,
+      "speed": 2.5,
       "collidesAir": false,
       "frontColor": "dbc412",
       "backColor": "dbc412"
     },
     "geno": {
       "damage": 20,
-      "lifetime": 28,
-      "speed": 5,
-      "reloadMultiplier": 1.2,
+      "lifetime": 40,
+      "speed": 2.5,
       "ammoMultiplier": 2,
       "status": "radiation2",
       "statusDuration": 120,
@@ -37,15 +36,15 @@
       "backColor": "a5fc0d"
     },
     "collarise": {
-      "damage": 34,
-      "splashDamage": 15,
+      "damage": 15,
+      "splashDamage": 25,
       "splashDamageRadius": 20,
       "status": "blasted",
       "ammoMultiplier": 2,
-      "lifetime": 43,
+      "lifetime": 40,
       "frontColor": "9e0e0e",
       "backColor": "9e0e0e",
-      "speed": 3,
+      "speed": 2,
       "collidesAir": false
     }
   },

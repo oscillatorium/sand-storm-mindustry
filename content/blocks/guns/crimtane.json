@@ -5,7 +5,7 @@
   "size": 1,
   "health": 300,
   "range": 40,
-  "reload": 120,
+  "reload": 90,
   "targetGround": true,
   "targetAir": true,
   "shootEffect": "none",
@@ -18,7 +18,7 @@
     "collarise": {
       "type": "ShrapnelBulletType",
       "length": 40,
-      "damage": 75,
+      "damage": 375,
       "serrationWidth": 0,
       "serrations": 0,
       "pierce": true,

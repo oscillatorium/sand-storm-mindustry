@@ -1,0 +1,67 @@
+{
+  "type": "ItemTurret",
+  "name": "Crimtane",
+  "description": "Detonates quartzite on impact, creating a small explosion that damages enemies.",
+  "size": 1,
+  "health": 300,
+  "range": 40,
+  "reload": 60,
+  "targetGround": true,
+  "targetAir": true,
+  "shootSound": "shootFuse",
+  "recoil": 0,
+  "outlineColor": "402000",
+  "shootY": 2,
+  "ammoTypes": {
+    "collarise": {
+      "type": "ShrapnelBulletType",
+      "length": 40,
+      "damage": 75,
+      "width": 6,
+      "pierce": true,
+      "fromColor": "FF7744FF",
+      "toColor": "DD5533FF",
+      "status": "blasted",
+      "statusDuration": 300,
+      "hitSound": "none",
+      "hitEffect": "none"
+    }
+  },
+  "requirements": [
+    {"item": "fossil", "amount": 15},
+    {"item": "collarise", "amount": 15}
+  ],
+  "category": "turret",
+  "research": {
+    "parent": "desert-gun",
+    "requirements": [
+      {"item": "fossil", "amount": 150},
+      {"item": "collarise", "amount": 150}
+    ]
+  },
+  "squareSprite": false,
+  "drawer": {
+    "type": "DrawTurret",
+    "basePrefix": "sand-stormv2-",
+    "parts": [
+      {
+        "type": "RegionPart",
+        "suffix": "-left",
+        "x": -2.25,
+        "y": 0,
+        "progress": "warmup",
+        "moveRot": 20,
+        "under": false
+      },
+      {
+        "type": "RegionPart",
+        "suffix": "-right",
+        "x": 2.25,
+        "y": 0,
+        "progress": "warmup",
+        "moveRot": -20,
+        "under": false
+      }
+    ]
+  }
+}

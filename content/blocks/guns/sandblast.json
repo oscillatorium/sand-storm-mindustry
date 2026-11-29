@@ -55,6 +55,7 @@
         "cone": 15,
         "lightOpacity": 0
       },
+      "smokeEffect": "none",
       "hitEffect": "none",
       "despawnEffect": "none"
     }
@@ -72,8 +73,8 @@
     ],
     "objectives": [
       {
-        "type": "OnSector",
-        "preset": "SandStorm"
+        "type": "research",
+        "content": "sand-catcher"
       }
     ]
   },

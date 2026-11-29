@@ -27,6 +27,20 @@
       "status": "blasted",
       "statusDuration": 300,
       "shootEffect": "none",
+      "smokeEffect": {
+        "type": "ParticleEffect",
+        "particles": 7,
+        "lifetime": 18,
+        "length": 22,
+        "cone": 35,
+        "line": true,
+        "strokeFrom": 1.5,
+        "strokeTo": 0,
+        "lenFrom": 5,
+        "lenTo": 0,
+        "colorFrom": "FF7744FF",
+        "colorTo": "DD5533FF"
+      },
       "hitSound": "none",
       "hitEffect": "none"
     }

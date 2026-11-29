@@ -1,6 +1,6 @@
  type: ShockMine
- name: Quartzite mine
- description: "blows up violently when stepped on"
+ name: Quartzite Mine
+ description: "Blows up violently when stepped on."
  underBullets: true
  health: 45
  baseExplosiveness: 0.5
@@ -13,13 +13,13 @@
  priority: -1
  category: effect
   research: {
-parent: desert-gun
+parent: crimtane
 requirements: [
-  collarise/250
-  geno/150
+  collarise/500
+  sand-fabric/100
 ]
 }
 requirements : [
-        collarise/20
-        geno/5
+        collarise/5
+        sand-fabric/10
     ]

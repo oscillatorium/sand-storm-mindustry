@@ -30,13 +30,13 @@
       "smokeEffect": {
         "type": "ParticleEffect",
         "particles": 7,
-        "lifetime": 18,
-        "length": 22,
+        "lifetime": 30,
+        "length": 35,
         "cone": 35,
         "line": true,
-        "strokeFrom": 1.5,
+        "strokeFrom": 3,
         "strokeTo": 0,
-        "lenFrom": 5,
+        "lenFrom": 10,
         "lenTo": 0,
         "colorFrom": "FF7744FF",
         "colorTo": "DD5533FF"

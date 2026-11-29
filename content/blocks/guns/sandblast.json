@@ -10,9 +10,9 @@
   "targetAir": true,
   "shootSound": "none",
   "loopSound": "loopSpray",
-  "recoil": 0.0625,
+  "recoil": 0.25,
   "outlineColor": "402000",
-  "shootY": 2,
+  "shootY": 1.75,
   "shoot": {
     "type": "ShootBarrel",
     "shots": 4,

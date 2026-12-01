@@ -37,7 +37,7 @@
       "ignoreRotation": true,
       "shootCone": 360,
       "shootSound": "blockExplodeExplosive",
-      "shake": 5,
+      "shake": 15,
       "bullet": {
         "speed": 0,
         "lifetime": 5,

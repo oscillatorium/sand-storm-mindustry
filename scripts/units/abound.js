@@ -1,4 +1,4 @@
-const baseShadow = 0.12;
+const baseShadow = 0.3;
 const shadowMap = {};
 
 Events.run(Trigger.update, () => {

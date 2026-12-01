@@ -3,7 +3,7 @@
   "name": "Abound",
   "description": "Falls to the ground, dealing damage within a small radius around itself. Deals more damage directly beneath it.",
   "speed": 0.4,
-  "rotateSpeed": 0.1,
+  "rotateSpeed": 1.666666666666667,
   "accel": 0.1,
   "drag": 0.1,
   "lockLegBase": true,

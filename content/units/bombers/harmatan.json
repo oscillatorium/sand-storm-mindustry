@@ -1,6 +1,6 @@
 {
   "type": "flying",
-  "name": "harmatan",
+  "name": "Harmattan",
   "speed": 1.5,
   "outlineColor": "80400D",
   "health": 525,
@@ -129,13 +129,17 @@
     }
   ],
   "research": {
-    "parent": "geno-reconstructor",
+    "parent": "hamsin",
     "requirements": [
       "fossil/2000",
       "geno/1500",
       "collarise/1750"
     ],
     "objectives": [
+      {
+        "type": "research",
+        "content": "geno-reconstructor"
+      },
       {
         "type": "OnSector",
         "preset": "vortex"

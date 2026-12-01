@@ -51,6 +51,7 @@
         "height": 16,
         "width": 16,
         "maxRange": 30,
+        "shake": 4.5,
         "shootEffect": "none",
         "smokeEffect": "none",
         "hitSound": "none",

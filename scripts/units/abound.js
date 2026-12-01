@@ -7,9 +7,9 @@ Events.run(Trigger.update, () => {
     Groups.unit.each(u => {
         if (u.type == abound) {
             if (u.hasEffect(StatusEffects.unmoving)) {
-                u.shadowElevationScl = 0;
+                u.elevation = 0;
             } else {
-                u.shadowElevationScl = Mathf.approachDelta(u.shadowElevationScl, 1, 0.03);
+                u.elevation = Mathf.approachDelta(u.elevation, 1, 0.03);
             }
         }
     });

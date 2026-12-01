@@ -16,8 +16,8 @@ requirements: [
  ]
     "objectives": [
       {
-        "type": "Research",
-        "content": "geno"
+        "type": "SectorComplete",
+        "content": "geno-base"
       }
     ]
 }

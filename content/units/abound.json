@@ -39,7 +39,7 @@
         "absorbable": false,
         "damage": 350,
         "splashDamage": 150,
-        "splashDamageRadius": 36,
+        "splashDamageRadius": 48,
         "frontColor": "00000000",
         "backColor": "00000000",
         "lightColor": "00000000",

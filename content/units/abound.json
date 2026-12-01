@@ -1,0 +1,101 @@
+{
+  "type": "legs",
+  "name": "Abound",
+  "speed": 0.4,
+  "accel": 0.1,
+  "drag": 0.1,
+  "legCount": 6,
+  "legLength": 8,
+  "legForwardScl": 1,
+  "legMoveSpace": 1.1,
+  "legBaseOffset": 1,
+  "legSpeed": 0.25,
+  "shadowElevation": 0.2,
+  "flying": false,
+  "hitSize": 16,
+  "health": 700,
+  "outlineColor": "402000",
+  "range": 10,
+  "armor": 5,
+  "immunities": [
+    "radiation1"
+  ],
+  "weapons": [
+    {
+      "x": 0,
+      "y": -1,
+      "shootStatus": "unmoving",
+      "shootStatusDuration": 90,
+      "mirror": false,
+      "reload": 180,
+      "faceTarget": false,
+      "ignoreRotation": true,
+      "shootCone": 360,
+      "shootSound": "blockExplodeExplosive",
+      "bullet": {
+        "speed": 0,
+        "lifetime": 1,
+        "absorbable": false,
+        "damage": 50,
+        "splashDamage": 150,
+        "splashDamageRadius": 24,
+        "frontColor": "00000000",
+        "backColor": "00000000",
+        "lightColor": "00000000",
+        "sprite": "clear",
+        "height": 16,
+        "width": 16,
+        "maxRange": 12,
+        "shootEffect": "none",
+        "smokeEffect": "none",
+        "hitSound": "none",
+        "hitEffect": "none",
+        "despawnEffect": {
+          "type": "MultiEffect",
+          "lifetime": 120,
+          "effects": [
+            {
+              "type": "WaveEffect",
+              "sizeFrom": 0,
+              "sizeTo": 24,
+              "lifetime": 30,
+              "colorFrom": "F7CBA4CC",
+              "colorTo": "F7CBA400",
+              "strokeFrom": 5,
+              "strokeTo": 0
+            },
+            {
+              "type": "ParticleEffect",
+              "particles": 15,
+              "lifetime": 40,
+              "length": 30,
+              "baseLength": 10,
+              "sizeFrom": 2,
+              "sizeTo": 5,
+              "colorFrom": "F7CBA4CC",
+              "colorTo": "F7CBA400",
+              "layer": 20
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "research": {
+    "parent": "skitch",
+    "requirements": [
+      "fossil/1200",
+      "geno/800"
+    ],
+    "objectives": [
+      {
+        "type": "research",
+        "content": "geno-reconstructor"
+      },
+      {
+        "type": "OnSector",
+        "preset": "gate"
+      }
+    ]
+  }
+}

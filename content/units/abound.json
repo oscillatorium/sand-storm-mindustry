@@ -1,11 +1,12 @@
 {
   "type": "legs",
   "name": "Abound",
+  "description": "Falls to the ground, dealing damage within a small radius around itself. Deals more damage directly beneath it.",
   "speed": 0.4,
   "accel": 0.1,
   "drag": 0.1,
   "legCount": 6,
-  "legLength": 8,
+  "legLength": 12,
   "legForwardScl": 1,
   "legMoveSpace": 1.1,
   "legBaseOffset": 1,
@@ -15,7 +16,7 @@
   "hitSize": 16,
   "health": 700,
   "outlineColor": "402000",
-  "range": 10,
+  "range": 14,
   "armor": 5,
   "immunities": [
     "radiation1"
@@ -36,7 +37,7 @@
         "speed": 0,
         "lifetime": 1,
         "absorbable": false,
-        "damage": 50,
+        "damage": 350,
         "splashDamage": 150,
         "splashDamageRadius": 24,
         "frontColor": "00000000",
@@ -45,11 +46,38 @@
         "sprite": "clear",
         "height": 16,
         "width": 16,
-        "maxRange": 12,
+        "maxRange": 24,
         "shootEffect": "none",
         "smokeEffect": "none",
         "hitSound": "none",
-        "hitEffect": "none",
+        "hitEffect": {
+          "type": "MultiEffect",
+          "lifetime": 120,
+          "effects": [
+            {
+              "type": "WaveEffect",
+              "sizeFrom": 0,
+              "sizeTo": 24,
+              "lifetime": 30,
+              "colorFrom": "F7CBA4CC",
+              "colorTo": "F7CBA400",
+              "strokeFrom": 5,
+              "strokeTo": 0
+            },
+            {
+              "type": "ParticleEffect",
+              "particles": 15,
+              "lifetime": 40,
+              "length": 30,
+              "baseLength": 10,
+              "sizeFrom": 2,
+              "sizeTo": 5,
+              "colorFrom": "F7CBA4CC",
+              "colorTo": "F7CBA400",
+              "layer": 20
+            }
+          ]
+        },
         "despawnEffect": {
           "type": "MultiEffect",
           "lifetime": 120,

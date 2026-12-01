@@ -1,4 +1,5 @@
-const baseShadow = 0.06;
+const baseShadow = 0.12;
+const shadowMap = {};
 
 Events.run(Trigger.update, () => {
     if (!Vars.state.isGame() || Vars.state.isPaused()) return;
@@ -6,26 +7,28 @@ Events.run(Trigger.update, () => {
     const abound = Vars.content.unit("sand-stormv2-abound");
     if (abound == null) return;
 
+    let minScl = 1;
+
     Groups.unit.each(u => {
         if (u.type == abound) {
-            if (u._shadowScl === undefined) u._shadowScl = 1;
+            let scl = shadowMap[u.id] !== undefined ? shadowMap[u.id] : 1;
 
             if (u.hasEffect(StatusEffects.unmoving)) {
-                u._shadowScl = 0;
+                scl = 0;
             } else {
-                u._shadowScl = Mathf.approachDelta(u._shadowScl, 1, 0.03);
+                scl = Mathf.approachDelta(scl, 1, 0.03);
             }
+
+            shadowMap[u.id] = scl;
+            if (scl < minScl) minScl = scl;
         }
     });
+
+    abound.shadowElevation = baseShadow * minScl;
 });
 
-Events.run(Trigger.preDraw, () => {
-    const abound = Vars.content.unit("sand-stormv2-abound");
-    if (abound == null) return;
-
-    Groups.unit.each(u => {
-        if (u.type == abound && u._shadowScl !== undefined) {
-            abound.shadowElevation = baseShadow * u._shadowScl;
-        }
-    });
+Events.on(ResetEvent, () => {
+    for (let key in shadowMap) {
+        delete shadowMap[key];
+    }
 });

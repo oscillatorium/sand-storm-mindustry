@@ -181,8 +181,8 @@
         "x": 0,
         "y": 0,
         "progress": "reload",
-        "rotation": 45
-        "moveRot": -20,
+        "rotation": 30,
+        "moveRot": 45,
         "under": true
       },
       {
@@ -191,8 +191,8 @@
         "x": 0,
         "y": 0,
         "progress": "reload",
-        "rotation": -45
-        "moveRot": 20,
+        "rotation": -30
+        "moveRot": -45,
         "under": true
       }
     ]

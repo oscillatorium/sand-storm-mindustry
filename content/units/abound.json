@@ -20,6 +20,7 @@
   "health": 700,
   "outlineColor": "402000",
   "range": 16,
+  "maxRange": 36,
   "armor": 5,
   "immunities": [
     "radiation1"
@@ -37,13 +38,13 @@
       "ignoreRotation": true,
       "shootCone": 360,
       "shootSound": "blockExplodeExplosive",
-      "shake": 10,
+      "shake": 7.5,
       "bullet": {
         "speed": 0,
         "lifetime": 5,
         "absorbable": false,
-        "damage": 350,
-        "splashDamage": 150,
+        "damage": 300,
+        "splashDamage": 200,
         "splashDamageRadius": 40,
         "frontColor": "00000000",
         "backColor": "00000000",

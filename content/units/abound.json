@@ -39,7 +39,7 @@
         "absorbable": false,
         "damage": 350,
         "splashDamage": 150,
-        "splashDamageRadius": 24,
+        "splashDamageRadius": 36,
         "frontColor": "00000000",
         "backColor": "00000000",
         "lightColor": "00000000",
@@ -56,8 +56,8 @@
           "effects": [
             {
               "type": "WaveEffect",
-              "sizeFrom": 0,
-              "sizeTo": 24,
+              "sizeFrom": 16,
+              "sizeTo": 36,
               "lifetime": 30,
               "colorFrom": "F7CBA4CC",
               "colorTo": "F7CBA400",
@@ -68,7 +68,7 @@
               "type": "ParticleEffect",
               "particles": 15,
               "lifetime": 40,
-              "length": 30,
+              "length": 40,
               "baseLength": 10,
               "sizeFrom": 2,
               "sizeTo": 5,
@@ -84,8 +84,8 @@
           "effects": [
             {
               "type": "WaveEffect",
-              "sizeFrom": 0,
-              "sizeTo": 24,
+              "sizeFrom": 16,
+              "sizeTo": 36,
               "lifetime": 30,
               "colorFrom": "F7CBA4CC",
               "colorTo": "F7CBA400",
@@ -96,7 +96,7 @@
               "type": "ParticleEffect",
               "particles": 15,
               "lifetime": 40,
-              "length": 30,
+              "length": 40,
               "baseLength": 10,
               "sizeFrom": 2,
               "sizeTo": 5,

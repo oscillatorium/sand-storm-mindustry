@@ -181,8 +181,9 @@
         "x": 0,
         "y": 0,
         "progress": "reload",
-        "moveRot": 20,
-        "under": false
+        "rotation": 45
+        "moveRot": -20,
+        "under": true
       },
       {
         "type": "RegionPart",
@@ -190,8 +191,9 @@
         "x": 0,
         "y": 0,
         "progress": "reload",
-        "moveRot": -20,
-        "under": false
+        "rotation": -45
+        "moveRot": 20,
+        "under": true
       }
     ]
   }

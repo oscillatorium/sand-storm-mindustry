@@ -80,7 +80,7 @@
       "intervalRandomSpread": 0,
       "intervalBullet": {
         "type": "BasicBulletType",
-        "damage": 17,,
+        "damage": 17,
         "status": "buried",
         "statusDuration": 30,
         "speed": 0.034,

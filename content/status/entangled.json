@@ -1,7 +1,6 @@
 {
   "type": "StatusEffect",
-  "name": "Опутан",
-  "description": "Опутан пустынной тканью.",
+  "name": "Entangled",
   "color": "805333",
   "speedMultiplier": 0.25,
   "reloadMultiplier": 0.5

@@ -1,6 +1,5 @@
-name: radiation2
+name: Radiation
 speedMultiplier: 0.50
 reloadMultiplier: 0.9
-show: true
 intervalDamageTime: 60
 intervalDamage: 10

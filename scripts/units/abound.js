@@ -7,7 +7,7 @@ Events.run(Trigger.update, () => {
     const abound = Vars.content.unit("sand-stormv2-abound");
     if (abound == null) return;
 
-    let minScl = 1;
+    abound.shadowElevation = 0;
 
     Groups.unit.each(u => {
         if (u.type == abound) {
@@ -20,11 +20,32 @@ Events.run(Trigger.update, () => {
             }
 
             shadowMap[u.id] = scl;
-            if (scl < minScl) minScl = scl;
         }
     });
+});
 
-    abound.shadowElevation = baseShadow * minScl;
+Events.run(Trigger.draw, () => {
+    if (!Vars.state.isGame()) return;
+
+    const abound = Vars.content.unit("sand-stormv2-abound");
+    if (abound == null || abound.shadowRegion == null) return;
+
+    Groups.unit.each(u => {
+        if (u.type == abound && !u.dead) {
+            let scl = shadowMap[u.id] !== undefined ? shadowMap[u.id] : 1;
+            let elev = baseShadow * scl;
+
+            Draw.z(Layer.groundUnit - 1);
+            Draw.color(Pal.shadow);
+            Draw.rect(
+                abound.shadowRegion,
+                u.x + UnitType.shadowTX * elev,
+                u.y + UnitType.shadowTY * elev,
+                u.rotation - 90
+            );
+            Draw.color();
+        }
+    });
 });
 
 Events.on(ResetEvent, () => {

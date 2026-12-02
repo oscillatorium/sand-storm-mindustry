@@ -17,11 +17,11 @@
   "shadowElevation": 0.2,
   "flying": false,
   "hitSize": 16,
-  "health": 700,
+  "health": 1000,
+  "armor": 7.5,
   "outlineColor": "402000",
   "range": 16,
-  "maxRange": 36,
-  "armor": 5,
+  "maxRange": 36,
   "immunities": [
     "radiation1"
   ],
@@ -31,7 +31,7 @@
       "y": -2,
       "shootStatus": "unmoving",
       "shootStatusDuration": 90,
-      "rotation": true,
+      "rotation": false,
       "mirror": false,
       "reload": 180,
       "faceTarget": false,

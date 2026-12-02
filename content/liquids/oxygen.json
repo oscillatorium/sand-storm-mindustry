@@ -1,9 +1,9 @@
 {
   "type": "liquid",
   "name": "Кислород",
-  "description": "Используется для химических реакций окисления.",
+  "description": "Огнеопасный реактивный газ. Используется в качестве окислителя в производстве.",
   "color": "00eeee",
-  "viscosity": 0.0,
+  "viscosity": 0.5,
   "lightColor": "eeffff",
   "heatCapacity": 0.5,
   "flammability": 1.5,
@@ -11,7 +11,7 @@
   "coolant": false,
   "gas": true,
   "research": {
-    "parent": "geno",
+    "parent": "hydrogen",
     "planet": "big-desert",
     "requirements": []
   }

@@ -1,0 +1,103 @@
+{
+  "type": "ItemTurret",
+  "name": "Lariat",
+  "description": "Fires a wide fan of fabric ropes, entangling and halting enemies.",
+  "size": 2,
+  "health": 500,
+  "range": 200,
+  "rotate": false,
+  "reload": 30,
+  "outlineColor": "402000",
+  "targetGround": true,
+  "targetAir": true,
+  "targetBlocks": false,
+  "shoot": {
+    "type": "ShootPattern",
+    "shots": 30
+  },
+  "inaccuracy": 15,
+  "ammoTypes": {
+    "sand-fabric": {
+      "type": "BasicBulletType",
+      "collidesTiles": false,
+      "speed": 8,
+      "damage": 0.5,
+      "lifetime": 25,
+      "knockback": -0.5,
+      "width": 4,
+      "height": 6,
+      "shrinkX": 0,
+      "shrinkY": 0,
+      "lightColor": "9c6f49ff",
+      "frontColor": "805333ff",
+      "backColor": "805333ff",
+      "trailColor": "b08968ff",
+      "trailLength": 8,
+      "trailWidth": 4,
+      "status": "entangled",
+      "statusDuration": 60,
+      "homingPower": 0.01,
+      "homingRange": 80,
+      "shootEffect": "none",
+      "smokeEffect": "none",
+      "hitEffect": {
+        "type": "WaveEffect",
+        "lifetime": 15,
+        "sizeFrom": 0,
+        "sizeTo": 12,
+        "strokeFrom": 4,
+        "strokeTo": 1,
+        "colorFrom": "b08968ff",
+        "colorTo": "805333ff"
+      },
+      "despawnEffect": {
+        "type": "WaveEffect",
+        "lifetime": 12,
+        "sizeFrom": 0,
+        "sizeTo": 8,
+        "strokeFrom": 4,
+        "strokeTo": 1,
+        "colorFrom": "b08968ff",
+        "colorTo": "805333ff"
+      }
+    }
+  },
+  "requirements": [
+    {"item": "fossil", "amount": 120},
+    {"item": "sand-fabric", "amount": 40}
+  ],
+  "category": "turret",
+  "research": {
+    "parent": "lasso",
+    "requirements": [
+      {"item": "fossil", "amount": 1200},
+      {"item": "sand-fabric", "amount": 400}
+    ]
+  },
+  "shootSound": "shootReign",
+  "squareSprite": false,
+  "drawer": {
+    "type": "DrawTurret",
+    "basePrefix": "sand-stormv2-",
+    "parts": [
+      {
+        "type": "RegionPart",
+        "suffix": "-left",
+        "x": -4.5,
+        "y": 0,
+        "progress": "recoil",
+        "moveRot": -20,
+        "under": false
+      },
+      {
+        "type": "RegionPart",
+        "suffix": "-right",
+        "x": 4.5,
+        "y": 0,
+        "progress": "recoil",
+        "moveRot": 20,
+        "under": false
+      }
+    ]
+  }
+}

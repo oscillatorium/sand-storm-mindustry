@@ -1,7 +1,7 @@
 {
   "name": "Sanded",
   "color": "F7CBA4",
-  "speedMultiplier": 0.⁹,
+  "speedMultiplier": 0.9,
   "reloadMultiplier": 0.9,
   "effectChance": 0.1,
   "effect": {

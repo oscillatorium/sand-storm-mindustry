@@ -6,7 +6,7 @@
   "maxAmmo": 5,
   "size": 1,
   "health": 250,
-  "range": 120,
+  "range": 200,
   "reload": 45,
   "targetGround": true,
   "targetAir": true,
@@ -14,7 +14,7 @@
   "loopSound": "loopConveyor",
   "recoil": 0.5,
   "outlineColor": "402000",
-  "outlineRadius": 2,
+  "outlineRadius": 3, 
   "shootY": 2,
   "ammoTypes": {
     "sand-fabric": {
@@ -22,7 +22,7 @@
       "damage": 5,
       "speed": 8,
       "ammoMultiplier": 1,
-      "lifetime": 12,
+      "lifetime": 25,
       "hitSize": 6,
       "knockback": -8,
       "status": "entangled",
@@ -76,7 +76,7 @@
         "type": "RegionPart",
         "suffix": "-lasso",
         "x": 0,
-        "y": 0,
+        "y": -1.75,
         "moveRot": 360,
         "progress": "reload",
         "under": false

@@ -7,7 +7,8 @@
   "size": 1,
   "health": 300,
   "range": 40,
-  "reload": 90,
+  "rotate": false,
+  "reload": 120,
   "targetGround": true,
   "targetAir": true,
   "shootEffect": "none",
@@ -21,7 +22,7 @@
       "type": "ShrapnelBulletType",
       "ammoMultiplier": 1,
       "length": 40,
-      "damage": 375,
+      "damage": 300,
       "serrationWidth": 0,
       "serrations": 0,
       "pierce": true,
@@ -49,14 +50,14 @@
     }
   },
   "requirements": [
-    {"item": "fossil", "amount": 15},
+    {"item": "fossil", "amount": 45},
     {"item": "collarise", "amount": 15}
   ],
   "category": "turret",
   "research": {
     "parent": "desert-gun",
     "requirements": [
-      {"item": "fossil", "amount": 150},
+      {"item": "fossil", "amount": 450},
       {"item": "collarise", "amount": 150}
     ]
   },

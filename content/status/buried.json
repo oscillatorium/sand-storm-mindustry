@@ -1,8 +1,8 @@
 {
   "name": "Buried",
   "color": "C89666",
-  "speedMultiplier": 0.1,
-  "reloadMultiplier": 0.5,
+  "speedMultiplier": 0.25,
+  "reloadMultiplier": 0.25,
   "dragMultiplier": 2.0,
   "effectChance": 0.25,
   "effect": {

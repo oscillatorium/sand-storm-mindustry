@@ -2,8 +2,8 @@
   "type": "ItemTurret",
   "name": "Lasso",
   "description": "Fires ropes made of sand fabric, pulling enemies closer.",
-  "ammoPerShot": 1,
-  "maxAmmo": 20,
+  "ammoPerShot": 2,
+  "maxAmmo": 5,
   "size": 1,
   "health": 250,
   "range": 120,
@@ -19,7 +19,7 @@
       "type": "BasicBulletType",
       "damage": 5,
       "speed": 8,
-      "ammoMultiplier": 4,
+      "ammoMultiplier": 1,
       "lifetime": 12,
       "hitSize": 6,
       "knockback": -8,
@@ -72,18 +72,12 @@
     "parts": [
       {
         "type": "RegionPart",
-        "suffix": "-fan",
+        "suffix": "-lasso",
         "x": 0,
         "y": 0,
         "moveRot": 360,
-        "progress": {
-          "type": "warmup",
-          "op": "mul",
-          "other": {
-            "type": "time",
-            "scl": 20
-          }
-        }
+        "progress": "reload",
+        "under": false
       }
     ]
   }

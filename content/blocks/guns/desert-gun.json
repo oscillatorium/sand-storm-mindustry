@@ -4,6 +4,7 @@
   "description": "The initial gun is not bad but quickly loses its relevance.",
   "targetAir": false,
   "targetGround": true,
+  "rotate": false,
   "size": 1,
   "health": 100,
   "outlineIcon": false,
@@ -49,14 +50,14 @@
     }
   },
   "requirements": [
-    {"item": "fossil", "amount": 20}
+    {"item": "fossil", "amount": 30}
   ],
   "category": "turret",
-  "shootSound": "laser",
+  "shootSound": "shootLaser",
   "research": {
     "parent": "core-desert",
     "requirements": [
-      {"item": "fossil", "amount": 200}
+      {"item": "fossil", "amount": 15}
     ]
   },
   "squareSprite": false,

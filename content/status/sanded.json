@@ -6,15 +6,15 @@
   "effectChance": 0.1,
   "effect": {
     "type": "ParticleEffect",
-    "particles": 1,
+    "particles": 2,
     "lifetime": 20,
     "length": 6,
-    "sizeFrom": 2,
+    "sizeFrom": 1,
     "sizeTo": 0,
     "colorFrom": "F7CBA4AA",
     "colorTo": "D4A37300"
   },
   "transition": "buried",
-  "transitionChance": 0.000166666666666,
-  "transitionDuration": 300
+  "transitionChance": 0.001666666666667,
+  "transitionDuration": 120
 }

@@ -7,6 +7,7 @@
   "size": 1,
   "health": 250,
   "range": 80,
+  "rotate": false,
   "reload": 12,
   "targetGround": true,
   "targetAir": true,
@@ -64,14 +65,16 @@
   },
   "requirements": [
     {"item": "fossil", "amount": 25},
-    {"item": "sand-fabric", "amount": 50}
+    {"item": "sand", "amount": 10},
+    {"item": "sand-fabric", "amount": 10}
   ],
   "category": "turret",
   "research": {
     "parent": "desert-gun",
     "requirements": [
       {"item": "fossil", "amount": 250},
-      {"item": "sand-fabric", "amount": 500}
+      {"item": "sand", "amount": 100},
+      {"item": "sand-fabric", "amount": ¹00}
     ],
     "objectives": [
       {

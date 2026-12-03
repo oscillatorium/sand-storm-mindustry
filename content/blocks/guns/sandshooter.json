@@ -11,7 +11,8 @@
   "targetGround": true,
   "shootCone": 60,
   "inaccuracy": 3,
-  "shootSound": "spray",
+  "loopSound": "spray",
+  "shootSound": "none",
   "ammoPerShot": 1,
   "outlineIcon": false,
   "trackingRange": 200,
@@ -25,7 +26,7 @@
     "sand": {
       "type": "BasicBulletType",
       "damage": 5,
-      "status": "buried",
+      "status": "sanded",
       "statusDuration": 12,
       "buildingDamageMultiplier": 1.4,
       "knockback": 3,
@@ -43,7 +44,7 @@
     "sand-stormv2-hematite": {
       "type": "BasicBulletType",
       "damage": 10,
-      "status": "buried",
+      "status": "sanded",
       "statusDuration": 12,
       "buildingDamageMultiplier": 1.6,
       "knockback": 5,

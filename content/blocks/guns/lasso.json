@@ -10,9 +10,11 @@
   "reload": 45,
   "targetGround": true,
   "targetAir": true,
-  "shootSound": "shootSnap",
+  "shootSound": "shootFlame",
+  "loopSound": "loopConveyor",
   "recoil": 0.5,
   "outlineColor": "402000",
+  "outlineRadius": 2,
   "shootY": 2,
   "ammoTypes": {
     "sand-fabric": {

@@ -23,7 +23,11 @@
   "range": 16,
   "maxRange": 36,
   "immunities": [
-    "radiation1"
+    "radiation1",
+    "slow",
+    "entangled",
+    "sanded",
+    "buried"
   ],
   "weapons": [
     {
@@ -46,6 +50,8 @@
         "damage": 300,
         "splashDamage": 200,
         "splashDamageRadius": 40,
+        "status": "buried",
+        "statusDuration": 180,
         "frontColor": "00000000",
         "backColor": "00000000",
         "lightColor": "00000000",

@@ -1,0 +1,20 @@
+{
+  "name": "Sanded",
+  "color": "F7CBA4",
+  "speedMultiplier": 0.⁹,
+  "reloadMultiplier": 0.9,
+  "effectChance": 0.1,
+  "effect": {
+    "type": "ParticleEffect",
+    "particles": 1,
+    "lifetime": 20,
+    "length": 6,
+    "sizeFrom": 2,
+    "sizeTo": 0,
+    "colorFrom": "F7CBA4AA",
+    "colorTo": "D4A37300"
+  },
+  "transition": "buried",
+  "transitionChance": 0.000166666666666,
+  "transitionDuration": 300
+}

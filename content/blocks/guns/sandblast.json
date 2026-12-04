@@ -74,7 +74,7 @@
     "requirements": [
       {"item": "fossil", "amount": 250},
       {"item": "sand", "amount": 100},
-      {"item": "sand-fabric", "amount": ¹00}
+      {"item": "sand-fabric", "amount": 100}
     ],
     "objectives": [
       {

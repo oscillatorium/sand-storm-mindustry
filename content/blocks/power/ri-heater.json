@@ -8,13 +8,8 @@
   "hasLiquids": false,
   "hasPower": false,
   "craftTime": 60,
-    "consumes": {
-    "itemList": {
-      "items": [
-        "geno/1",
-        "undoum/2"
-      ]
-    }
+  "consumes": {
+    "itemRadioactive": {}
   },
   "heatOutput": 9,
   "requirements": [

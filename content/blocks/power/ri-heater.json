@@ -1,7 +1,7 @@
 {
   "type": "HeatProducer",
-  "name": "Радиоизотопный нагреватель",
-  "description": "Производит тепло путём распада радиоактивных материалов.",
+  "name": "Radioisotope Heater",
+  "description": "Produces heat from the decay of radioactive substances.",
   "size": 2,
   "health": 250,
   "hasItems": true,
@@ -22,8 +22,8 @@
     "parent": "fire-heater",
     "requirements": [
       {"item": "fossil", "amount": 750},
-      {"item": "sand-fabric", "amount": 1500},
-      {"item": "geno", "amount": 2000}
+      {"item": "sand-fabric", "amount": 500},
+      {"item": "geno", "amount": 500}
     ]
   },
   "drawer": {
@@ -36,7 +36,7 @@
         "type": "DrawHeatOutput",
         "suffix": "-heat",
         "color": "ffaa55"
-      }
+      },
       {
         "type": "DrawGlowRegion",
         "suffix": "-glow",

@@ -39,7 +39,7 @@
       "shootCone": 360,
       "rotate": false,
       "mirror": false,
-      "shootSound": "shootMalign",
+      "shootSound": "shootLaser",
       "shootSoundVolume": 0.25,
       "shoot": {
         "shots": 20,
@@ -62,8 +62,8 @@
         "statusDuration": 180,
         "hitEffect": {
           "type": "WaveEffect",
-          "colorFrom": "00ff00",
-          "colorTo": "00dd00",
+          "colorFrom": "11ff11",
+          "colorTo": "11dd11",
           "lifetime": 30,
           "sizeTo": 20,
           "sizeFrom": 0,
@@ -79,7 +79,7 @@
     {
       "type": "ShapePart",
       "sides": 3,
-      "color": "00dd00",
+      "color": "11dd11",
       "hollow": true,
       "layer": 110,
       "radius": 7,
@@ -93,7 +93,7 @@
     {
       "type": "ShapePart",
       "circle": true,
-      "color": "00dd00",
+      "color": "11dd11",
       "hollow": true,
       "layer": 110,
       "radius": 8,

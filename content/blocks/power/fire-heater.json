@@ -1,7 +1,7 @@
 {
   "type": "HeatProducer",
-  "name": "Сжигательный нагреватель",
-  "description": "Производит тепло из любых воспламеняемых материалов.",
+  "name": "Fire Heater",
+  "description": "Generates heat by burning any flammable materials.",
   "size": 2,
   "health": 200,
   "hasItems": true,
@@ -13,20 +13,30 @@
   },
   "heatOutput": 6,
   "requirements": [
-    {"item": "asterite", "amount": 50},
-    {"item": "pyrit", "amount": 25}
+    {"item": "fossil", "amount": 50},
+    {"item": "sand-fabric", "amount": 25}
   ],
   "category": "power",
   "research": {
-    "parent": "small-burner-generator",
+    "parent": "core-desert",
     "requirements": [
-      {"item": "asterite", "amount": 50},
-      {"item": "pyrit", "amount": 25}
+      {"item": "fossil", "amount": 500},
+      {"item": "sand-fabric", "amount": 250}
     ]
   },
+  "squareSprite": false,
   "drawer": {
     "type": "DrawMulti",
     "drawers": [
+      {
+        "type": "DrawRegion",
+        "suffix": "-bottom"
+      },
+      {
+        "type": "DrawRegion",
+        "suffix": "-fan",
+        "rotateSpeed": 1.5
+      },
       {
         "type": "DrawDefault"
       },
@@ -34,6 +44,12 @@
         "type": "DrawHeatOutput",
         "suffix": "-heat",
         "color": "ffaa55"
+      },
+      {
+        "type": "DrawGlowRegion",
+        "suffix": "-glow",
+        "color": "ffaa5580",
+        "alpha": 0.5
       }
     ]
   }

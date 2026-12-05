@@ -1,20 +1,28 @@
 {
-  "type": "ThermalGenerator",
+  "type": "AttributeCrafter",
   "name": "Vortex Mill",
-  "description": "Generates energy from gusts of wind during a sandstorm.",
+  "description": "Collects impulse from gusts of wind during a sandstorm.",
   "size": 2,
   "health": 250,
-  "hasPower": true,
-  "powerProduction": 0.8333333333333333,
+  "hasPower": false,
+  "hasLiquids": true,
+  "liquidCapacity": 30,
   "attribute": "wind",
-  "displayEfficiencyScale": 1,
+  "baseEfficiency": 0,
+  "boostScale": 1,
   "minEfficiency": -1,
-  "generateEffect": "none",
+  "displayEfficiencyScale": 1,
+  "craftTime": 60,
+  "outputLiquid": {
+    "liquid": "impulse",
+    "amount": 0.1666666667
+  },
+  "craftEffect": "none",
   "requirements": [
     {"item": "pyrit", "amount": 50},
     {"item": "sand-fabric", "amount": 75}
   ],
-  "category": "power",
+  "category": "crafting",
   "research": {
     "parent": "small-burner-generator",
     "requirements": [

@@ -8,21 +8,26 @@
   "hasLiquids": false,
   "hasPower": false,
   "craftTime": 60,
-  "consumes": {
-    "itemRadioactive": {}
+    "consumes": {
+    "itemList": {
+      "items": [
+        "geno/1",
+        "undoum/2"
+      ]
+    }
   },
-  "heatOutput": 18,
+  "heatOutput": 9,
   "requirements": [
-    {"item": "pyrit", "amount": 75},
-    {"item": "asterite", "amount": 50},
+    {"item": "fossil", "amount": 75},
+    {"item": "sand-fabric", "amount": 50},
     {"item": "geno", "amount": 50}
   ],
   "category": "power",
   "research": {
     "parent": "fire-heater",
     "requirements": [
-      {"item": "pyrit", "amount": 750},
-      {"item": "asterite", "amount": 1500},
+      {"item": "fossil", "amount": 750},
+      {"item": "sand-fabric", "amount": 1500},
       {"item": "geno", "amount": 2000}
     ]
   },
@@ -36,6 +41,12 @@
         "type": "DrawHeatOutput",
         "suffix": "-heat",
         "color": "ffaa55"
+      }
+      {
+        "type": "DrawGlowRegion",
+        "suffix": "-glow",
+        "color": "ffaa5580",
+        "alpha": 0.5
       }
     ]
   }

@@ -1,9 +1,9 @@
 {
   "type": "ItemTurret",
   "name": "Erg",
-  "description": "shoots slow uncontrollable rockets",
+  "description": "Fires fast missiles at enemies.",
   "size": 3,
-  "health": 1050,
+  "health": 1500,
   "range": 800,
   "reload": 240,
   "maxAmmo": 60,
@@ -11,10 +11,13 @@
   "predictTarget": false,
   "trackingRange": 880,
   "ammoPerShot": 5,
-  "outlineIcon": false,
-  "hasPower": true,
+  "outlineColor": "402000",
+  "hasPower": false,
   "consumes": {
-    "power": 0.5
+    "liquid": {
+      "liquid": "impulse",
+      "amount": 1.666666667
+    }
   },
   "ammoTypes": {
     "collarise": {
@@ -64,9 +67,52 @@
       }
     ]
   },
+  "squareSprite": false,
   "drawer": {
     "type": "DrawTurret",
-    "basePrefix": "sand-stormv2-",
     "heatProgress": "warmup"
+    "basePrefix": "sand-stormv2-",
+    "parts": [
+      {
+        "type": "RegionPart",
+        "suffix": "-bottom",
+        "under": true
+      },
+      {
+        "type": "RegionPart",
+        "suffix": "-bottom-left",
+        "moveX": -2,
+        "progress": "warmup",
+        "under": true
+      },
+      {
+        "type": "RegionPart",
+        "suffix": "-bottom-right",
+        "moveX": 2,
+        "progress": "warmup",
+        "under": true
+      },
+      {
+        "type": "RegionPart",
+        "suffix": "-top-left",
+        "moveX": -2,
+        "progress": "warmup",
+        "under": false
+      },
+      {
+        "type": "RegionPart",
+        "suffix": "-top-right",
+        "moveX": 2,
+        "progress": "warmup",
+        "under": false
+      },
+      {
+        "type": "RegionPart",
+        "suffix": "-rocket",
+        "moveY": -2.75,
+        "progress": "reload",
+        "under": true
+      }
+    ]
   }
 }

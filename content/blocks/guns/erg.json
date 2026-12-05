@@ -14,6 +14,10 @@
   "ammoPerShot": 5,
   "outlineColor": "40200000",
   "hasPower": false,
+  "shootY": 0,
+  "shoot": {
+    "firstShotDelay": 30,
+  },
   "consumes": {
     "liquid": {
       "liquid": "impulse",
@@ -115,7 +119,7 @@
       {
         "type": "RegionPart",
         "suffix": "-rocket",
-        "moveY": -4,
+        "moveY": -6,
         "progress": "reload",
         "under": true
       }

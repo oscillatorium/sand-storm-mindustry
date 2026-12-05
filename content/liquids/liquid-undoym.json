@@ -1,7 +1,7 @@
 {
   "type": "cellLiquid",
-  "name": "Жидкий ундоум",
-  "description": "Органическая жидкость, содержащая клетки способные использовать процесс радиосинтеза и радиолиза для получения и обработки энергии из углекислого газа. Ну короче живная хрень",
+  "name": "Liquid Undoum",
+  "description": "Organic liquid that utilizes radiosynthesis and radiolysis for nourishment.",
   "color": "00ff00",
   "effect": "radiation2",
   "viscosity": 0.8,

@@ -1,7 +1,7 @@
 {
   "type": "liquid",
-  "name": "Диоксид серы",
-  "description": "Зелёный газ. Вызывает коррозию.",
+  "name": "Sulfur Dioxide",
+  "description": "A corrosive gas derived from pyrite. Used as ammunition.",
   "color": "B8C84D",
   "flammability": 0.0,
   "temperature": 0.4,

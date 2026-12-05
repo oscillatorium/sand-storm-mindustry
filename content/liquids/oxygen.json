@@ -1,7 +1,7 @@
 {
   "type": "liquid",
   "name": "Кислород",
-  "description": "Огнеопасный реактивный газ. Используется в качестве окислителя в производстве.",
+  "description": "Flammable reactive gas. Used in manufacturing.",
   "color": "00eeee",
   "viscosity": 0.5,
   "lightColor": "eeffff",
@@ -11,7 +11,7 @@
   "coolant": false,
   "gas": true,
   "research": {
-    "parent": "hydrogen",
+    "parent": "geno",
     "planet": "big-desert",
     "requirements": []
   }

@@ -9,12 +9,7 @@
   "hasPower": false,
   "craftTime": 60,
   "consumes": {
-    "itemList": {
-      "items": [
-        "sand-fabric/1",
-        "collarise/2"
-      ]
-    }
+    "itemFlammable": {}
   },
   "heatOutput": 6,
   "requirements": [

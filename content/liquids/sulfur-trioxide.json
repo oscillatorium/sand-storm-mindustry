@@ -1,7 +1,7 @@
 {
   "type": "liquid",
-  "name": "Триоксид серы",
-  "description": "Светлоголубая, очень подвижная жидкость. Вызывает коррозию.",
+  "name": "Sulfur Dioxide",
+  "description": "Sulfur dioxide, enriched with oxygen. Used as ammunition.",
   "color": "88ddff",
   "flammability": 0.0,
   "temperature": 0.3,

@@ -6,12 +6,13 @@
   "health": 1500,
   "range": 800,
   "reload": 240,
+  "rotate": false,
   "maxAmmo": 60,
   "shootCone": 35,
   "predictTarget": false,
   "trackingRange": 880,
   "ammoPerShot": 5,
-  "outlineColor": "402000",
+  "outlineIcon": false,
   "hasPower": false,
   "consumes": {
     "liquid": {
@@ -73,6 +74,11 @@
     "heatProgress": "warmup"
     "basePrefix": "sand-stormv2-",
     "parts": [
+        {
+        "type": "RegionPart",
+        "suffix": "-outline",
+        "under": true
+      },
       {
         "type": "RegionPart",
         "suffix": "-bottom",
@@ -109,7 +115,7 @@
       {
         "type": "RegionPart",
         "suffix": "-rocket",
-        "moveY": -2.75,
+        "moveY": -3.5,
         "progress": "reload",
         "under": true
       }

@@ -1,6 +1,6 @@
 {
   "type": "liquid",
-  "name": "Кислород",
+  "name": "Oxygen",
   "description": "Flammable reactive gas. Used in manufacturing.",
   "color": "00eeee",
   "viscosity": 0.5,

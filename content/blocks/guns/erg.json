@@ -12,7 +12,7 @@
   "predictTarget": false,
   "trackingRange": 880,
   "ammoPerShot": 5,
-  "outlineIcon": false,
+  "outlineColor": "40200000",
   "hasPower": false,
   "consumes": {
     "liquid": {
@@ -115,7 +115,7 @@
       {
         "type": "RegionPart",
         "suffix": "-rocket",
-        "moveY": -3.5,
+        "moveY": -4,
         "progress": "reload",
         "under": true
       }

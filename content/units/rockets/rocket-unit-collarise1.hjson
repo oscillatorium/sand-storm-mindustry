@@ -2,12 +2,13 @@ type: missile
 physics: false
 template: MissileUnitType
 flying: true
-speed: 4
+speed: 4
+
 useUnitCap: false
 engineSize: 0.2
 engineOffset: 2.5
-lifetime: 195
-rotateSpeed: 3.5
+lifetime: 200
+rotateSpeed: 1.0
 hitSize: 3
 trailLength: 4
 trailScl: 3
@@ -20,8 +21,8 @@ trailColor: fcba03
 aimDst: 4
 drawCell: false
 outlines: true
-outlineRadius: 2
-outlineColor: fcba03
+outlineRadius: 3
+outlineColor: 402000
 range: 4
 hidden: true  
 weapons: [
@@ -34,7 +35,7 @@ weapons: [
     shake: 1
     bullet: {
       type: ExplosionBulletType
-      damage:40
+      damage: 40
       splashDamage: 160
       splashDamageRadius: 36
       status:blasted

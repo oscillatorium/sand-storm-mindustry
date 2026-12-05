@@ -15,16 +15,16 @@
   "craftTime": 60,
   "outputLiquid": {
     "liquid": "impulse",
-    "amount": 0.1666666667
+    "amount": 0.0833333333
   },
   "craftEffect": "none",
   "requirements": [
     {"item": "pyrit", "amount": 50},
     {"item": "sand-fabric", "amount": 75}
   ],
-  "category": "crafting",
+  "category": "power",
   "research": {
-    "parent": "small-burner-generator",
+    "parent": "fire-heater",
     "requirements": [
       {"item": "pyrit", "amount": 500},
       {"item": "sand-fabric", "amount": 750}
@@ -56,7 +56,8 @@
       {
         "type": "DrawRegion",
         "suffix": "-fan",
-        "rotateSpeed": 1.5
+        "rotateSpeed": 0.001,
+        "spinSprite": true 
       }
     ]
   }

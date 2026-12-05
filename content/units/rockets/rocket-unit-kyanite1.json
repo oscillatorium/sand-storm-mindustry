@@ -71,8 +71,8 @@
         "homingPower": 0.5,
         "homingDelay": 100,
         "homingRange": 572,
-        "hitEffect": "shootLaser",
-        "despawnEffect": "shootLaser"
+        "hitEffect": "shootAvert",
+        "despawnEffect": "shootAvert"
       }
     }
   ],

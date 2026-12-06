@@ -7,6 +7,7 @@
   "range": 800,
   "reload": 300,
   "rotate": false,
+  "rotateSpeed": 1.6666666667
   "maxAmmo": 10,
   "shootCone": 35,
   "predictTarget": false,
@@ -21,7 +22,7 @@
   "consumes": {
     "liquid": {
       "liquid": "impulse",
-      "amount": 0.166666667
+      "amount": 0.4166666667
     }
   },
   "ammoTypes": {
@@ -81,7 +82,7 @@
     "heatProgress": "warmup"
     "basePrefix": "sand-stormv2-",
     "parts": [
-        {
+      {
         "type": "RegionPart",
         "suffix": "-outline",
         "under": true

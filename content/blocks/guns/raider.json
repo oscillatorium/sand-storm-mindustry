@@ -10,7 +10,7 @@
   "inaccuracy": 0,
   "targetAir": true,
   "targetGround": true,
-  "outlineColor": "402000",
+  "outlineColor": "40200000",
   "rotateSpeed": 3,
   "category": "turret",
   "requirements": [
@@ -179,6 +179,13 @@
     "type": "DrawTurret",
     "basePrefix": "sand-stormv2-",
     "parts": [
+      {
+        "type": "RegionPart",
+        "suffix": "-outline",
+        "x": 0,
+        "y": 0,
+        "under": true
+      },
       {
         "type": "RegionPart",
         "suffix": "-1",

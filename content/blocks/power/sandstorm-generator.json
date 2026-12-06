@@ -6,7 +6,7 @@
   "health": 250,
   "hasPower": false,
   "hasLiquids": true,
-  "liquidCapacity": 30,
+  "liquidCapacity": 10,
   "attribute": "wind",
   "baseEfficiency": 0,
   "boostScale": 1,
@@ -15,7 +15,7 @@
   "craftTime": 60,
   "outputLiquid": {
     "liquid": "impulse",
-    "amount": 0.0833333333
+    "amount": 0.1666666667
   },
   "craftEffect": "none",
   "requirements": [
@@ -50,13 +50,13 @@
       {
         "type": "DrawGlowRegion",
         "suffix": "-glow",
-        "color": "e8d17480",
-        "alpha": 0.4
+        "color": "e8d17440",
+        "alpha": 0.5
       },
       {
         "type": "DrawRegion",
         "suffix": "-fan",
-        "rotateSpeed": 0.001,
+        "rotateSpeed": 0.1666666667,
         "spinSprite": true 
       }
     ]

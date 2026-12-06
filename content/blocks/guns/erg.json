@@ -84,11 +84,6 @@
     "parts": [
       {
         "type": "RegionPart",
-        "suffix": "-outline",
-        "under": true
-      },
-      {
-        "type": "RegionPart",
         "suffix": "-bottom",
         "under": true
       },
@@ -125,6 +120,13 @@
         "suffix": "-rocket",
         "moveY": -6,
         "progress": "recoil",
+        "under": true
+      },
+      {
+        "type": "RegionPart",
+        "suffix": "-blades",
+        "moveY": -6,
+        "progress": "warmup",
         "under": true
       }
     ]

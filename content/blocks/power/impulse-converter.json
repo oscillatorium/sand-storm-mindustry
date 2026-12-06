@@ -1,0 +1,40 @@
+{
+  "type": "HeatCrafter",
+  "name": "Impulse Converter",
+  "description": "Converts heat into an impulse.",
+  "size": 2,
+  "health": 250,
+  "hasItems": false,
+  "hasLiquids": true,
+  "hasPower": false,
+  "liquidCapacity": 30,
+  "craftTime": 60,
+  "heatRequirement": 6,
+  "maxEfficiency": 1,
+  "outputLiquids": [
+    {"liquid": "impulse", "amount": 0.1666666666666667}
+  ],
+  "requirements": [
+    {"item": "pyrit", "amount": 50},
+    {"item": "asterite", "amount": 25},
+    {"item": "sand-fabric", "amount": 30}
+  ],
+  "category": "power",
+  "research": {
+    "parent": "fire-heater",
+    "requirements": [
+      {"item": "pyrit", "amount": 5000},
+      {"item": "asterite", "amount": 250},
+      {"item": "sand-fabric", "amount": 3000}
+    ]
+  },
+  "squareSprite": false,
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      { "type": "DrawDefault" },
+      { "type": "DrawHeatInput" },
+      { "type": "DrawLiquidTile", "drawLiquid": "sand-stormv2-impulse", "padLeft": 1, "padBottom": 1, "padTop": 1, "padRight": 1 }
+    ]
+  }
+}

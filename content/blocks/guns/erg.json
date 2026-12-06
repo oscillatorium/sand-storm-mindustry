@@ -1,13 +1,13 @@
 {
   "type": "ItemTurret",
   "name": "Erg",
-  "description": "Fires fast missiles at enemies.",
+  "description": "Fires fast missiles at enemies. Requires impulse to operate.",
   "size": 3,
   "health": 1500,
   "range": 800,
   "reload": 300,
   "rotate": false,
-  "maxAmmo": 60,
+  "maxAmmo": 10,
   "shootCone": 35,
   "predictTarget": false,
   "trackingRange": 880,
@@ -21,11 +21,12 @@
   "consumes": {
     "liquid": {
       "liquid": "impulse",
-      "amount": 1.666666667
+      "amount": 0.166666667
     }
   },
   "ammoTypes": {
     "collarise": {
+      "shootSound": "shootScathe",
       "ammoMultiplier": 1,
       "shootEffect": "shootBig",
       "smokeEffect": "shootBigSmoke",
@@ -34,6 +35,7 @@
       "spawnUnit": "rocket-unit-collarise1"
     },
     "geno": {
+      "shootSound": "shootScathe",
       "ammoMultiplier": 1,
       "shootEffect": "shootBig",
       "smokeEffect": "shootBigSmoke",
@@ -42,6 +44,7 @@
       "spawnUnit": "rocket-unit-geno1"
     },
     "kyanite": {
+      "shootSound": "shootScathe",
       "ammoMultiplier": 1,
       "shootEffect": "shootBig",
       "smokeEffect": "shootBigSmoke",

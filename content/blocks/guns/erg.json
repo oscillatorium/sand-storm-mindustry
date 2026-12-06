@@ -8,6 +8,7 @@
   "reload": 300,
   "rotate": false,
   "rotateSpeed": 0.8333333333
+  "recoil": 4,
   "maxAmmo": 10,
   "shootCone": 35,
   "predictTarget": false,
@@ -22,7 +23,7 @@
   "consumes": {
     "liquid": {
       "liquid": "impulse",
-      "amount": 0.4166666667
+      "amount": 0.3333333333
     }
   },
   "ammoTypes": {

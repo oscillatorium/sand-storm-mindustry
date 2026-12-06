@@ -61,6 +61,7 @@
         "width": 24,
         "height": 24,
         "sprite": "sand-stormv2-starred-tetragon",
+        "spin": -1.5,
         "shrinkX": 0,
         "shrinkY": 0,
         "frontColor": "66DDFF",
@@ -71,11 +72,10 @@
         "circleShooterRadius": 32,
         "circleShooterRadiusSmooth": 32,
         "homingPower": 0.5,
-        "homingDelay": 60,
-        "homingRange": 160,
+        "homingDelay": 100,
+        "homingRange": 50,
         "hitEffect": "none",
-        "despawnEffect": "none",
-        "shootSound": "shootAvert"
+        "despawnEffect": "none"
       }
     }
   ],

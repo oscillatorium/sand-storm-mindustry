@@ -1,7 +1,7 @@
 {
   "type": "ItemTurret",
   "name": "Sandshooter",
-  "description": "Fires a high-pressure stream of abrasive sand or hematite. Requires power to operate.",
+  "description": "Fires a high-pressure stream of abrasive sand or hematite. Requires impulse to operate.",
   "size": 2,
   "health": 500,
   "reload": 2,
@@ -16,11 +16,15 @@
   "ammoPerShot": 1,
   "outlineIcon": false,
   "trackingRange": 200,
-  "hasPower": true,
+  "hasPower": false,
   "hasItems": true,
+  "hasLiquids": true,
   "maxAmmo": 60,
   "consumes": {
-    "power": 0.8333333333333333
+    "liquid": {
+      "liquid": "impulse",
+      "amount": 0.0833333333
+    }
   },
   "ammoTypes": {
     "sand": {
@@ -32,7 +36,7 @@
       "knockback": 3,
       "speed": 10,
       "lifetime": 12.5,
-      "ammoMultiplier": 15,
+      "ammoMultiplier": 10,
       "frontColor": "f4e8aa",
       "backColor": "e4d599",
       "width": 4,
@@ -51,7 +55,7 @@
       "speed": 10,
       "rangeChange": 75,
       "lifetime": 20,
-      "ammoMultiplier": 30,
+      "ammoMultiplier": 15,
       "frontColor": "FF7744FF",
       "backColor": "DD5533FF",
       "width": 4,

@@ -7,7 +7,7 @@
   "range": 800,
   "reload": 300,
   "rotate": false,
-  "rotateSpeed": 1.6666666667
+  "rotateSpeed": 0.8333333333
   "maxAmmo": 10,
   "shootCone": 35,
   "predictTarget": false,
@@ -127,7 +127,7 @@
         "suffix": "-blades",
         "moveY": -6,
         "progress": "warmup",
-        "under": true
+        "under": false
       }
     ]
   }

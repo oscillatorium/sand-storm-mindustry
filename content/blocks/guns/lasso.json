@@ -38,9 +38,9 @@
       "statusDuration": 45,
       "width": 10,
       "height": 10,
-      "frontColor": "D96C00FF",
-      "backColor": "D96C00FF",
-      "trailColor": "D96C00FF",
+      "frontColor": "4C2600FF",
+      "backColor": "4C2600FF",
+      "trailColor": "4C2600FF",
       "trailWidth": 2.5,
       "trailLength": 40,
       "shootEffect": "none",
@@ -52,21 +52,21 @@
         "length": 15,
         "sizeFrom": 2,
         "sizeTo": 0,
-        "colorFrom": "F7CBA4FF",
-        "colorTo": "D4A37300"
+        "colorFrom": "4C2600FF",
+        "colorTo": "4C2600FF"
       },
       "despawnEffect": "none"
     }
   },
   "requirements": [
-    {"item": "fossil", "amount": 25},
+    {"item": "fossil", "amount": 10},
     {"item": "sand-fabric", "amount": 50}
   ],
   "category": "turret",
   "research": {
     "parent": "desert-gun",
     "requirements": [
-      {"item": "fossil", "amount": 250},
+      {"item": "fossil", "amount": 100},
       {"item": "sand-fabric", "amount": 500}
     ],
     "objectives": [

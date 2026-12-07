@@ -38,9 +38,9 @@
       "statusDuration": 45,
       "width": 10,
       "height": 10,
-      "frontColor": "4C2600FF",
-      "backColor": "4C2600FF",
-      "trailColor": "4C2600FF",
+      "frontColor": "4C2600",
+      "backColor": "4C2600",
+      "trailColor": "4C2600",
       "trailWidth": 2.5,
       "trailLength": 40,
       "shootEffect": "none",
@@ -52,8 +52,8 @@
         "length": 15,
         "sizeFrom": 2,
         "sizeTo": 0,
-        "colorFrom": "4C2600FF",
-        "colorTo": "4C2600FF"
+        "colorFrom": "4C2600",
+        "colorTo": "4C2600"
       },
       "despawnEffect": "none"
     }

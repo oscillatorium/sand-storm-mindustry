@@ -29,7 +29,7 @@
       "spin": 10,
       "shrinkY": 0.25,
       "shrinkX": 0.25,
-      "sprite": "sand-stormv2-lasso-lasso",
+      "sprite": "sand-stormv2-lasso-bullet",
       "ammoMultiplier": 1,
       "lifetime": 100,
       "hitSize": 4,

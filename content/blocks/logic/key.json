@@ -1,0 +1,21 @@
+{
+  "type": "Wall",
+  "name": "Key",
+  "description": "A strange design stolen from enemies.",
+  "details": "It seems this structure contains a code that unlocks something",
+  "size": 1,
+  "health": 50,
+  "armor": 0,
+  "requirements": [
+    {"item": "fossil", "amount": 15},
+    {"item": "sand-fabric", "amount": 25}
+  ],
+  "category": "logic",
+  "research": {
+    "parent": "sand-stormv2-pyrit-large-wall",
+    "requirements": [
+      {"item": "fossil", "amount": 300},
+      {"item": "sand-fabric", "amount": 500}
+    ]
+  }
+}

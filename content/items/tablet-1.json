@@ -1,0 +1,9 @@
+{
+ "name": "Navigation Tablet",
+ "description": "Contains some coordinates.",
+ "details": "Soon...",
+ "color": "cb7700",
+ "cost": 1,
+ "alwaysUnlocked": false,
+ "research": "core-desert"
+}

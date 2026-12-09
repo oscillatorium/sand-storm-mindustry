@@ -1,0 +1,8 @@
+{
+ "name": "Architectural Tablet",
+ "description": "Contains drawings of mechanisms.",
+ "color": "ff6a00",
+ "cost": 1,
+ "alwaysUnlocked": false,
+ "research": "tablet-1"
+}

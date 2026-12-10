@@ -1,0 +1,8 @@
+{
+  "name": "Pyrite",
+  "description": "Much sturdier than fossil, used in more advanced blocks",
+  "cost": 2,
+  "color": "ff6a00",
+  "flammability": 0.05,
+  "research": "fossil"
+}

@@ -72,8 +72,8 @@
     ],
     "objectives": [
       {
-        "type": "SectorComplete",
-        "preset": "LongShot"
+        "type": "research",
+        "content": "tablet-2"
       }
     ]
   },

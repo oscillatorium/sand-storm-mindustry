@@ -1,20 +1,21 @@
 {
   "type": "ItemTurret",
-  "targetAir": true,
+  "targetAir": false,
   "targetGround": true,
   "size": 2,
   "health": 500,
-  "outlineIcon": true,
   "outlineColor": "402000",
+  "maxAmmo": 10,
+  "ammoPerShot": 2,
   "reload": 120,
-  "rotateSpeed": 5,
+  "rotateSpeed": 2.4,
   "shootCone": 10,
   "shoot": {
     "type": "ShootBarrel",
     "shots": 1,
     "shotDelay": 0,
     "barrels": [
-      0, -14, 0
+      0, -6, 0
     ]
   },
   "range": 240,
@@ -24,7 +25,7 @@
     "fossil": {
       "type": "ArtilleryBulletType",
       "damage": 10,
-      "splashDamage": 75,
+      "splashDamage": 50,
       "splashDamageRadius": 10,
       "ammoMultiplier": 1,
       "lifetime": 60,
@@ -34,24 +35,42 @@
       "frontColor": "AA8800",
       "backColor": "884400",
       "trailColor": "884400",
+      "shootEffect": "none",
+      "smokeEffect": "none",
       "hitEffect": "flakExplosion",
       "despawnEffect": "flakExplosion"
     },
-    "geno": {
+    "corundum": {
       "type": "ArtilleryBulletType",
       "damage": 10,
-      "splashDamage": 75,
-      "splashDamageRadius": 20,
+      "splashDamage": 100,
+      "splashDamageRadius": 10,
       "ammoMultiplier": 2,
       "lifetime": 60,
       "speed": 4,
       "width": 10,
       "height": 15,
-      "status": "radiation2",
-      "statusDuration": 120,
-      "frontColor": "44AA44",
-      "backColor": "448844",
-      "trailColor": "448844",
+      "frontColor": "997700",
+      "backColor": "773300",
+      "trailColor": "773300",
+      "shootEffect": "none",
+      "smokeEffect": "none",
+      "hitEffect": "flakExplosion",
+      "despawnEffect": "flakExplosion"
+    },
+      "pyrit": {
+      "type": "ArtilleryBulletType",
+      "damage": 10,
+      "splashDamage": 75,
+      "splashDamageRadius": 10,
+      "ammoMultiplier": 2,
+      "lifetime": 60,
+      "speed": 4,
+      "width": 10,
+      "height": 15,
+      "frontColor": "ff6a00",
+      "backColor": "aa6000",
+      "trailColor": "aa6000",
       "hitEffect": "flakExplosion",
       "despawnEffect": "flakExplosion"
     },
@@ -61,27 +80,31 @@
       "splashDamage": 100,
       "splashDamageRadius": 40,
       "status": "blasted",
-      "ammoMultiplier": 3,
+      "ammoMultiplier": 1,
       "lifetime": 60,
       "frontColor": "AA4444",
       "backColor": "884444",
       "trailColor": "884444",
       "speed": 4,
       "width": 10,
-      "height": 15
+      "height": 15,
+      "shootEffect": "none",
+      "smokeEffect": "none",
+      "hitEffect": "flakExplosion",
+      "despawnEffect": "flakExplosion"
     }
   },
   "requirements": [
-    {"item": "fossil", "amount": 120},
-    {"item": "geno", "amount": 40}
+    {"item": "sand-fabric", "amount": 100},
+    {"item": "pyrit", "amount": 50}
   ],
   "category": "turret",
-  "shootSound": "laser",
+  "shootSound": "shootDisperse",
   "research": {
-    "parent": "raider",
+    "parent": "desert-gun",
     "requirements": [
-      {"item": "fossil", "amount": 1200},
-      {"item": "geno", "amount": 400}
+      {"item": "sand-fabric", "amount": 1000},
+      {"item": "pyrit", "amount": 500}
     ]
   },
   "squareSprite": false,
@@ -92,11 +115,24 @@
       {
         "type": "RegionPart",
         "suffix": "-launcher",
-        "x": 0,
-        "y": -4,
+        "y": -3,
         "moveX": 0,
-        "moveY": 10,
+        "moveY": 6,
         "progress": "recoil",
+        "under": false
+      },
+      {
+        "type": "RegionPart",
+        "suffix": "-left",
+        "moveX": -1.5,
+        "progress": "warmup",
+        "under": false
+      },
+      {
+        "type": "RegionPart",
+        "suffix": "-right",
+        "moveX": 1.5,
+        "progress": "warmup",
         "under": false
       }
     ]

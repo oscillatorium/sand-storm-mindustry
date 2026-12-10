@@ -63,7 +63,7 @@
   ],
   "category": "turret",
   "research": {
-    "parent": "desert-beach",
+    "parent": "catapult",
     "requirements": [
       "fossil/5000",
       "pyrit/7500",

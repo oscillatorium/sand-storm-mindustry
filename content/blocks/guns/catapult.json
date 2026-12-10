@@ -9,6 +9,7 @@
   "ammoPerShot": 2,
   "reload": 120,
   "rotateSpeed": 2.4,
+  "rotate": false,
   "shootCone": 10,
   "shoot": {
     "type": "ShootBarrel",

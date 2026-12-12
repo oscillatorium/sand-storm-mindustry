@@ -53,11 +53,8 @@
       "y": -1,
       "mirror": false,
       "reload": 45,
-      "faceTarget": false,
       "ignoreRotation": true,
       "shootCone": 360,
-      "shootEffect": "none",
-      "smokeEffect": "none",
       "minShootVelocity": 0.0,
       "shootSound": "plasmadrop",
       "bullet": {
@@ -81,6 +78,8 @@
         "shrinkX": 0.5,
         "shrinkY": 0.5,
         "maxRange": 12,
+        "shootEffect": "none",
+        "smokeEffect": "none",
         "hitSound": "plasmaboom",
         "hitEffect": "none",
         "despawnEffect": {
@@ -121,13 +120,13 @@
       "x": -6,
       "y": -1,
       "radius": 2,
-      "rotation": 90
+      "rotation": 0
     },
     {
       "x": 6,
       "y": -1,
       "radius": 2,
-      "rotation": -90
+      "rotation": 0
     }
   ],
   "research": {

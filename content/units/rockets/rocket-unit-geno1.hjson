@@ -16,12 +16,12 @@ homingDelay: 15
 circleTarget: false
 faceTarget: true
 health: 75
-trailColor: 16e220
+trailColor: "16e220"
 aimDst: 4
 drawCell: false
 outlines: true
 outlineRadius: 3
-outlineColor: 402000
+outlineColor: "402000"
 range: 3
 hidden: true  
 weapons: [

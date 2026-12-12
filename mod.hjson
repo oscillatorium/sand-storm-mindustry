@@ -28,6 +28,7 @@ ground-black-pepper
 abound-before-the-nerf-essence
 tablet-1
 tablet-2
+tablet-3
 quicksand
 oxygen
 sulfur-dioxide
@@ -35,7 +36,7 @@ sulfur-trioxide
 liquid-undoym
 impulse
 core-desert
-fossil-container
+small-fossil-container
 collarise-mine
 bone-spike-trap
 fossil-conveyor
@@ -75,8 +76,8 @@ ri-heater
 sandstorm-generator
 teg-generator
 undoym-wire
-resonance-converter
-resonance-deconverter
+impulse-converter
+impulse-deconverter
 Desert-factory
 geno-reconstructor
 explosive-reconstructor
@@ -87,12 +88,11 @@ lasso
 crimtane
 resonance
 geno-gun
-desert-beach
+catapult
 sandshooter
 lariat
 crimera
 afflux
-brave
 erg
 efa
 hierophant
@@ -112,7 +112,6 @@ sand-message
 key
 introducer
 tablet-container
-tablet-message
 micro-bone-processor
 sanded
 buried

@@ -1,0 +1,8 @@
+{
+ "name": "Xelirite Tablet",
+ "description": "Contains access to Easter eggs and memes.",
+ "color": "ff6a00",
+ "cost": 1,
+ "alwaysUnlocked": false,
+ "research": "tablet-1"
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Instruction: Introducer"
+  "description": "Instructions for using the input device."
+  "details": "To enter a code, hover over the number and click so the arrow points to it. Repeat this until the code is entered. If the code is correct, something will open. If it is incorrect, nothing will happen. The number of attempts is unlimited.",
+  "color": "ff7733"
+}

@@ -39,17 +39,22 @@ immunities: [radiation1]
     }
     ]
     research: {
-parent: geno-reconstructor
+parent: crater
 requirements: [
  fossil/1200
- geno/1200
+ pyrit/1200
+ sand-fabric/1800
  ]
- objectives: [
-    {
-      type: OnSector
-      preset: vortex
-    }
-  ]
+     "objectives": [
+      {
+        "type": "research",
+        "content": "structurizer"
+      },
+      {
+        "type": "OnSector",
+        "preset": "gate"
+      }
+    ]
 }
 
 

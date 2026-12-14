@@ -1,6 +1,7 @@
 {
   "type": "UnitFactory",
   "name": "Shaper",
+  "description": "Produces units of the first tier.",
   "size": 3,
   "plans": [
     {

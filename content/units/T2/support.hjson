@@ -1,5 +1,5 @@
 type:flying
-name: "support"
+name: "Support"
 speed: 1.25
 flying: true
 health: 350

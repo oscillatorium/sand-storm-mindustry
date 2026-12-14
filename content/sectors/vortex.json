@@ -1,9 +1,8 @@
 {
   "planet": "big-desert",
   "sector": 233,
-  "name": "Вихрь",
+  "name": "Vortex",
   "difficulty": 8,
-  "description": "Вражеская база, через которую недавно проходил мощный [accent]полярный вихрь[], разрушив некоторые сооружения врага, дав идеальный случай для захвата вражеской базы и исследования технологий производства воздушных единиц второго уровня. Защищённые вражеские базы заставят использовать вас [accent]разные виды единиц[]",
   "alwaysUnlocked": false,
   "addStartingItems": false,
   "overrideLaunchDefaults": false,
@@ -26,7 +25,7 @@
       },
       {
         "type": "Research",
-        "content": "geno-reconstructor"
+        "content": "structurizer"
       }
     ]
   }

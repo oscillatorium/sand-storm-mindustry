@@ -133,13 +133,14 @@
     "parent": "hamsin",
     "requirements": [
       "fossil/2000",
-      "geno/1500",
+      "sand-fabric/1500",
+      "pyrit/1500",
       "collarise/1750"
     ],
     "objectives": [
       {
         "type": "research",
-        "content": "geno-reconstructor"
+        "content": "structurizer"
       },
       {
         "type": "OnSector",

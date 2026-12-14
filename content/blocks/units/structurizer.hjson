@@ -1,0 +1,41 @@
+{
+  type: Reconstructor
+  name: "Structurizer"
+  size: 3
+  health: 500
+  description: "Upgrades inputted units into the second tier."
+  constructTime: 1500
+  upgrades: [
+    [crater, support]
+    [skitch, abound]
+    [hamsin, harmatan]
+  ]
+  consumes: {
+    items:{
+      items: [
+        pyrit/50
+        fossil/75
+      ]
+    }
+  }
+  requirements: [
+    fossil/200
+    sand-fabric/150
+    pyrit/200
+  ]
+  category: units
+  research: {
+    parent: shaper
+    requirements: [
+      fossil/1500
+      sand-fabric/1125
+      pyrit/1500
+    ]
+    objectives: [
+      {
+        type: OnSector
+        preset: gate
+      }
+    ]
+  }
+}

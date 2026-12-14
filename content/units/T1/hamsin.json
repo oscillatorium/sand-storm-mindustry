@@ -3,7 +3,7 @@
   "name": "Khamsin",
   "description": "Flying kamikaze unit that crashes into enemies, dealing massive explosive damage.",
   "speed": 2,
-  "outlineColor": "80400D",
+  "outlineColor": "402000",
   "controller": "SuicideAI",
   "flying": true,
   "accel": 0.1,
@@ -16,7 +16,7 @@
     "blasted"
   ],
   "research": {
-    "parent": "Desert-factory",
+    "parent": "shaper",
     "objectives": [
       {
         "type": "SectorComplete",

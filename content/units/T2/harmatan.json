@@ -3,7 +3,7 @@
   "name": "Harmattan",
   "speed": 1.5,
   "outlineColor": "80400D",
-  "health": 525,
+  "health": 650,
   "armor": 2,
   "hitSize": 13,
   "flying": true,

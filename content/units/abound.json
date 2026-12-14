@@ -21,7 +21,8 @@
   "armor": 7.5,
   "outlineColor": "402000",
   "range": 16,
-  "maxRange": 36,
+  "maxRange": 36,
+
   "immunities": [
     "radiation1",
     "slow",
@@ -124,13 +125,13 @@
   "research": {
     "parent": "skitch",
     "requirements": [
-      "fossil/1200",
-      "geno/800"
+      "fossil/1000",
+      "pyrit/500"
     ],
     "objectives": [
       {
         "type": "research",
-        "content": "geno-reconstructor"
+        "content": "structurizer"
       },
       {
         "type": "OnSector",

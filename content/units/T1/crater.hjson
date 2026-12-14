@@ -1,5 +1,5 @@
 type: flying 
-name: "crater" 
+name: "Crater" 
 speed: 1 
 hitSize: 8 
 flying: true 
@@ -22,6 +22,7 @@ weapons: [
       sprite: sand-stormv2-starred-tetragon
       spin: 2.5
       speed: 4
+      shrinkY: 0
       width: 16
       height: 16
       damage: 5
@@ -34,7 +35,7 @@ weapons: [
   } 
 ] 
 research: { 
-  parent: Desert-factory 
+  parent: shaper
   requirements: [ 
     fossil/100 
     sand-fabric/250

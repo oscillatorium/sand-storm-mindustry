@@ -1,46 +1,40 @@
 {
   "type": "UnitFactory",
-  "name": "desert-factory",
+  "name": "Shaper",
   "size": 3,
-  
   "plans": [
     {
       "unit": "crater",
-      "time": 480,
+      "time": 600,
       "requirements": [
-        "fossil/25",
+        "fossil/10",
         "sand-fabric/10"
       ]
     },
     {
       "unit": "skitch",
-      "time": 560,
+      "time": 600,
       "requirements": [
-        "fossil/45"
+        "fossil/30"
       ]
     },
     {
       "unit": "hamsin",
       "time": 600,
       "requirements": [
-        "fossil/15",
-        "collarise/15",
-        "sand-fabric/5" 
+        "collarise/10",
+        "sand-fabric/10" 
       ]
     }
   ],
-  
   "requirements": [
-    "fossil/170"
+    "fossil/150"
   ],
-  
-  
   "category": "units",
-  
   "research": {
     "parent": "core-desert",
     "requirements": [
-      "fossil/85"
+      "fossil/150"
     ]
   }
 }

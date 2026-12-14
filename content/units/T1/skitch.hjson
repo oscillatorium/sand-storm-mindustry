@@ -1,7 +1,6 @@
 {
   "type": "mech",
-  "name": "skitch",
-  "description": "но дескриптион провидед",
+  "name": "Skitch",
   "speed": 0.5,
   "hitSize": 10,
   "outlineColor": "60400d",
@@ -31,7 +30,7 @@
     }
   ],
   "research": {
-    "parent": "Desert-factory",
+    "parent": "shaper",
     "requirements": [
       {"item": "fossil", "amount": 525}
     ]

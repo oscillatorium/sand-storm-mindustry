@@ -19,12 +19,15 @@
   },
   "requirements": [
     {"item": "fossil", "amount": 150},
-    {"item": "sand-fabric", "amount": 50},
-    {"item": "geno", "amount": 25}
+    {"item": "sand-fabric", "amount": 50}
   ],
   "category": "crafting",
   "research": {
     "parent": "sand-mixer",
+    "requirements": [
+      {"item": "fossil", "amount": 1500},
+      {"item": "sand-fabric", "amount": 500}
+    ],
     "objectives": [
       {
         "type": "SectorComplete",

@@ -1,10 +1,10 @@
 {
   "type": "SectorPreset",
   "planet": "big-desert",
-  "sector": 232,
+  "sector": 25,
   "difficulty": 6,
-  "name": "Воздуханское время",
-  "description": "Здесь влияние полярного вихря настолько сильно, что [accent]разрушает постройки[]. Вам придётся исследовать технологии [acid]регенераторов[] для защиты.",
+  "name": "Rough Time",
+  "description": "Here, the polar vortex's influence is so strong that it's destroying buildings. You'll need to research regenerator technology to protect yourself.",
   "captureWave": 25,
   "alwaysUnlocked": false,
   "addStartingItems": false,

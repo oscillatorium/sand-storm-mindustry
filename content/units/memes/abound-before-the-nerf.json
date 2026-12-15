@@ -1,0 +1,42 @@
+{
+  "type": "mech",
+  "name": "Абоунд (до нерфа)",
+  "speed": 0.4,
+  "flying": false,
+  "hitSize": 8,
+  "health": 750,
+  "range": 236,
+  "armor": 5,
+  "immunities": [
+    "radiation1"
+  ],
+  "weapons": [
+    {
+      "name": "abound-before-the-nerf-gun",
+      "reload": 17,
+      "rotate": false,
+      "mirror": false,
+      "x": 0,
+      "y": 0,
+      "bullet": {
+        "type": "BasicBulletType",
+        "speed": 4,
+        "damage": 35,
+        "lifetime": 59,
+        "color": "80CB70"
+      }
+    }
+  ],
+  "research": {
+    "parent": "abound",
+    "requirements": [
+      "abound-before-the-nerf-essence/1200"
+    ],
+    "objectives": [
+      {
+        "type": "research",
+        "content": "tablet-3"
+      }
+    ]
+  }
+}

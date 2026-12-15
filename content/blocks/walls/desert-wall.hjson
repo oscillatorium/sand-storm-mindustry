@@ -8,9 +8,9 @@ category: defense
 research: {
 parent: core-desert
 requirements: [
-  sand/12
+  sand/3
 ]
 }
 requirements : [
-        sand/6
+        sand/1
     ]

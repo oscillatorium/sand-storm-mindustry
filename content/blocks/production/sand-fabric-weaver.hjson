@@ -1,5 +1,6 @@
 type: GenericCrafter
-name: Синтезатор пустынной ткани
+name: Weaver
+description: Produces sand cloth from sand.
 size: 2
 hasItems: true
 craftTime: 60
@@ -41,7 +42,7 @@ research: {
     objectives: [ 
     { 
     type: OnSector 
-    preset: SandStorm
+    preset: dunes
     } 
   ] 
 },

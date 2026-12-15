@@ -1,7 +1,6 @@
 {
-  "name": "Кианит",
-  "description": "Синий кристалл, полученный из корунда и кварца под высоким давлением и температурой, имеющий свойства [#0000ff]самонаводки[].",
-  "details": "В реальности это самый обычный кристалл, но для мода можно дать ему интересные свойства...",
+  "name": "Kyanite",
+  "description": "A material derived from corundum. Used in logistics and homing munitions.",
   "color": "4444ee",
   "charge": 0.5,
   "cost": 5,

@@ -32,7 +32,7 @@
     "objectives": [
       {
         "type": "OnSector",
-        "preset": "SandStorm"
+        "preset": "dunes"
       }
     ]
   },
@@ -56,7 +56,7 @@
       {
         "type": "DrawRegion",
         "suffix": "-fan",
-        "rotateSpeed": 0.1666666667,
+        "rotateSpeed": 0.01666666667,
         "spinSprite": true 
       }
     ]

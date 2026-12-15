@@ -1,6 +1,6 @@
 {
-  "name": "Корунд",
-  "description": "Оксид алюминия, используется для производства кианита.",
+  "name": "Corundum",
+  "description": "A stone from the depths of Aridum. Requires processing.",
   "color": "BF5000",
   "research": "fossil"
 }

@@ -1,6 +1,6 @@
 
   planet: big-desert,
-  sector: 5,
+  sector: 16,
   difficulty: 2,
   captureWave: 10,
   name: Dunes

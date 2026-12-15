@@ -11,7 +11,7 @@ parent: fossil-wall
 objectives: [
   {
     type: OnSector
-    preset: SandStorm
+    preset: dunes
   }
   ]
 }

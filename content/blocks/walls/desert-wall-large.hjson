@@ -10,7 +10,7 @@ parent: desert-wall
 objectives: [
   {
     type: OnSector
-    preset: SandStorm
+    preset: dunes
   }
   ]
 }
@@ -18,5 +18,5 @@ requirements: [
   sand/350
 ]
 requirements : [
-       sand/24
+       sand/12
     ]

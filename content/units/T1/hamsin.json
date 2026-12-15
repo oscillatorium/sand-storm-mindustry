@@ -6,8 +6,6 @@
   "outlineColor": "402000",
   "controller": "SuicideAI",
   "flying": true,
-  "accel": 0.1,
-  "drag": 0.05,
   "health": 225,
   "armor": 0,
   "hitSize": 6,
@@ -20,13 +18,13 @@
     "objectives": [
       {
         "type": "SectorComplete",
-        "preset": "SandStorm"
+        "preset": "dunes"
       }
     ],
     "requirements": [
-      "fossil/1500",
-      "collarise/1500",
-      "sand-fabric/750"
+      "fossil/500",
+      "collarise/500",
+      "sand-fabric/250"
     ]
   },
   "weapons": [

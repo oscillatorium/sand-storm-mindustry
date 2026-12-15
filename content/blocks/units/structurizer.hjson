@@ -3,6 +3,7 @@
   name: "Structurizer"
   size: 3
   health: 500
+  squareSprite: false
   description: "Upgrades inputted units into the second tier."
   constructTime: 1500
   upgrades: [

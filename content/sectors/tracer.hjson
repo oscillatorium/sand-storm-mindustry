@@ -7,12 +7,12 @@
   overrideLaunchDefaults: false
   noLighting: true
   
-    research: { 
-  parent: SandStorm
-objectives: [ 
+  research: { 
+    parent: dunes
+      objectives: [ 
     { 
       type: SectorComplete  
-      preset: SandStorm
+      preset: dunes
     } 
   ] 
 } 

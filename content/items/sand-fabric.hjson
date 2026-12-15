@@ -1,7 +1,6 @@
 
-name: Sand Fabric
+name: Sand Cloth
 description: A lightweight and highly flammable material made from purified sand. Used in aircraft manufacturing and industrial plants.
 flammability: 0.75
 color: e4d19b
-research: fossil
-  hiddenOnPlanets: [serpulo, erekir]
+research: fossil

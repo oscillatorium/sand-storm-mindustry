@@ -2,18 +2,18 @@
   "planet": "big-desert",
   "sector": 54,
   "difficulty": 3,
-  "name": "geno-base"
-  "description": "this sector have new ore and enemy base, be careful!
+  "name": "Geno Base"
+  "description": "this sector have new ore and enemy base, be careful!"
   "alwaysUnlocked": false,
   "addStartingItems": false,
   "overrideLaunchDefaults":false,
   "noLighting":true,
   research: {
-  parent: SandStorm
+  parent: dunes
 objectives: [
     {
       type: SectorComplete
-      preset: SandStorm
+      preset: dunes
     }
   ]
 }

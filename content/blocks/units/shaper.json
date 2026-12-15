@@ -3,6 +3,7 @@
   "name": "Shaper",
   "description": "Produces units of the first tier.",
   "size": 3,
+  "squareSprite": false,
   "plans": [
     {
       "unit": "crater",

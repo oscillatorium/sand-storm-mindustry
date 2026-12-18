@@ -1,17 +1,17 @@
-// абобіш
+// рекуре
 require("mod/meta");
 require("environment/quick-sand-floor");
 require("units/DelayedBuilderAI");
 require("units/abound");
+require("undersand-bridge");
 
-// Хамсин → Харматтан → Сирокко → Ифири → Скирон/Апелиот
+// Тапок чтобы были тики процессоров после захвата сектора для секреток
 Events.run(Trigger.update, () => {
     if (Vars.state.isGame() && !Vars.state.isPaused() && Vars.state.isCampaign()) {
         // Тики тики тики
         if (Vars.state.rules.disableWorldProcessors) {
             Vars.state.rules.disableWorldProcessors = false;
         }
-
         // Тики тики тики
         if (Vars.state.getSector() != null && Vars.state.getSector().isCaptured()) {
             Team.all.forEach(team => {

@@ -1,8 +1,9 @@
 {
-  "name": "core-desert",
+  "name": "Core: Desert",
   "type": "CoreBlock",
   "health": 3000,
   "size": 3,
+  "buildTime": 1200,
   "isFirstTier": true,
   "itemCapacity": 1500,
   "alwaysUnlocked": true,
@@ -10,7 +11,11 @@
   "requirements": [
     {
       "item": "fossil",
-      "amount": 1000
+      "amount": 750
+    },
+    {
+      "item": "sand-fabric",
+      "amount": 250
     }
   ],
   "category": "effect",
@@ -18,7 +23,7 @@
     "root": true,
     "requiresUnlock": false,
     "planet": "big-desert",
-    "name": "big-desert",
+    "name": "Aridum",
     "icon": "core-desert"
   }
 }

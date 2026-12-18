@@ -1,0 +1,20 @@
+{
+ "type": "ItemBridge",
+ "name": "Undersand Bridge",
+  "description": "Allows items to pass underneath obstacles. Works only on sand.",
+  "health": 50,
+  "itemCapacity": 5,
+  "requirements": [
+    "sand-fabric/10"
+  ],
+  "range": 3,
+  "transportTime": 5,
+  "hasPower": false,
+  "category": "distribution",
+  "research": {
+		"parent": "rope-conveyor",
+		"requirements": [
+			"sand-fabric/100"
+		]
+	}
+}

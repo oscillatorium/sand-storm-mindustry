@@ -8,8 +8,7 @@
     "sand-fabric/10"
    ],
   "range": 3,
-  "speed": 0.035,
-  "transportTime": 30,
+  "transportTime": 12,
   "hasPower": false,
   "category": "distribution",
   "research": {

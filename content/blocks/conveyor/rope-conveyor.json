@@ -1,0 +1,19 @@
+{
+  "type": "Conveyor",
+  "name": "Rope Conveyor",
+  "junctionReplacement": "fossil-junction",
+  "bridgeReplacement": "fossil-bridge-conveyor",
+  "health": 25,
+  "speed": 0.036,
+  "displayedSpeed": 5.0,   
+  "requirements": [
+    "sand-fabric/1"
+    ],
+  "research": {
+  "parent": "core-desert",
+  "requirements": [
+    "sand-fabric/5"
+    ]
+  },
+  "category": "distribution"
+}

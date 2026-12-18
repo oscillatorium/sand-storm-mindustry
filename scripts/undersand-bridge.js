@@ -5,10 +5,11 @@ Events.on(BlockBuildEndEvent, event => {
             const isSand = floor == Blocks.sand || floor == Blocks.darksand;
             if (!isSand) {
                 event.tile.build.kill();
-                const warningText = "[scarlet]" + Core.bundle.get("bar.requires-sand", "Requires sand");
-Fx.pointHit.at(event.tile.worldx(), event.tile.worldy());
-Vars.ui.showLabel(warningText, 1.5, event.tile.worldx(), event.tile.worldy() + 8);
+                const warningText = String("[scarlet]" + Core.bundle.get("bar.requires-sand", "Requires sand"));
+                Fx.pointHit.at(event.tile.worldx(), event.tile.worldy());
+                Call.label(warningText, 1.5, event.tile.worldx(), event.tile.worldy() + 8);
             }
         }
     }
 });
+

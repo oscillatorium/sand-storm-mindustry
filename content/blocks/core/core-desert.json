@@ -8,6 +8,7 @@
   "itemCapacity": 1500,
   "alwaysUnlocked": true,
   "unitType": "sand-drone",
+  "squareSprite": false,
   "requirements": [
     {
       "item": "fossil",

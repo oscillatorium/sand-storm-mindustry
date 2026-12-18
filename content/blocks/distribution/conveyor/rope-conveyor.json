@@ -2,7 +2,7 @@
   "type": "Conveyor",
   "name": "Rope Conveyor",
   "junctionReplacement": "fossil-junction",
-  "bridgeReplacement": "fossil-bridge-conveyor",
+  "bridgeReplacement": "undersand-bridge",
   "health": 30,
   "speed": 0.035,
   "displayedSpeed": 5.0,   

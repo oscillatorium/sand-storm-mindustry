@@ -3,8 +3,8 @@
   "name": "Rope Conveyor",
   "junctionReplacement": "fossil-junction",
   "bridgeReplacement": "fossil-bridge-conveyor",
-  "health": 25,
-  "speed": 0.036,
+  "health": 30,
+  "speed": 0.035,
   "displayedSpeed": 5.0,   
   "requirements": [
     "sand-fabric/1"

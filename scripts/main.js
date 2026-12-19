@@ -4,6 +4,14 @@ require("environment/quick-sand-floor");
 require("units/DelayedBuilderAI");
 require("units/abound");
 require("undersand-bridge");
+// жажом жиж жижа
+Events.on(ContentInitEvent, () => {
+    const conv = Vars.content.block("sand-stormv2-rope-conveyor");
+    if (conv != null) {
+        conv.junctionReplacement = null;
+    }
+});
+
 
 // Тапок чтобы были тики процессоров после захвата сектора для секреток
 Events.run(Trigger.update, () => {

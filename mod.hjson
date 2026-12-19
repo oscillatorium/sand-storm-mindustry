@@ -1,9 +1,9 @@
 "name": "sand stormV2",
-"displayname": "[yellow[]]Sand Storm[[]]",
+"displayname": "[#e8d174[]]Сыншторм[[]]",
 "author": "Chmonya",
 "description": "This mod adds «Aridum» – a desert planet with fossil deposits and a touch of realistic chemistry and story. In fact, this is only one of 3 planets planned for the mod, but for now it's still in development. \n\n[accent[]]Mod author: Chmonya[[]] \n[accent[]]Content ideas: Xelirit, Chmonya[] \n[accent[]]Maps: Chmonya, Nikita, Great RITEG, Xelirit[[]] \n[accent[]]Sprites: Chmonya, Xelirit, Vexplay[[]] \n[accent[]]Code: Chmonya, Xelirit, Blehhhh cat[[]]\n[accent[]]Responsible for the mod: Xelirit[[]]",
 "subtitle": "[yellow[]]What?[[]]",
-"version": "0.34-alpha",
+"version": "0.34-beta",
 "minGameVersion": "160",
 "hidden": false,
 "dependencies": []
@@ -36,24 +36,11 @@ sulfur-trioxide
 liquid-undoym
 impulse
 core-desert
-small-fossil-container
 collarise-mine
 bone-spike-trap
-fossil-conveyor
-fossil-junction
-fossil-router
-fossil-distributor
-fossil-bridge-conveyor
-fossil-sorter
-inverted-fossil-sorter
-overflow-fossil-gate
-underflow-fossil-gate
-fossil-unloader
-fossil-conduit
-fossil-liquid-junction
-fossil-liquid-router
-fossil-bridge-conduit
-fossil-pump
+rope-conveyor
+rope-arrow
+undersand-bridge
 water-concentrator
 desert-drill
 geno-drill

@@ -2,7 +2,6 @@
   "type": "Conveyor",
   "name": "Rope Conveyor",
   "description": "Moves items forward using a ropes.",
-  "junctionReplacement": "none",
   "bridgeReplacement": "undersand-bridge",
   "health": 30,
   "speed": 0.035,

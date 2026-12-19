@@ -10,6 +10,7 @@
   "range": 3,
   "transportTime": 12,
   "hasPower": false,
+  "squareSprite": false,
   "category": "distribution",
   "research": {
     "parent": "rope-conveyor",

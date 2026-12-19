@@ -1,0 +1,18 @@
+{
+  "type": "DuctRouter",
+  "name": "Rope Arrow",
+	"description": "standard Router.",
+  "category": "distribution",
+  "health": 50,
+	"regionRotated1": 1,
+	"speed": 12,
+  "requirements": [
+		{"item": "sand-fabric", "amount": 3}
+  ],
+  "research": {
+  "parent": "rope-conveyor",
+  "requirements": [
+    "sand-fabric/30"
+    ]
+  }
+}

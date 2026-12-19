@@ -4,7 +4,7 @@
   "description": "Moves items forward using a ropes.",
   "bridgeReplacement": "undersand-bridge",
   "health": 30,
-  "speed": 0.035,
+  "speed": 0.0525,
   "displayedSpeed": 5.0,
   "requirements": [
     "sand-fabric/1"

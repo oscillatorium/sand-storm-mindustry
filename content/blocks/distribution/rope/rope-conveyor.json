@@ -8,12 +8,8 @@
   "displayedSpeed": 5.0,   
   "requirements": [
     "sand-fabric/1"
-    ],
-  "research": {
-  "parent": "core-desert",
-  "requirements": [
-    "sand-fabric/5"
-    ]
-  },
+  ],
+  "research": "core-desert",
+  "alwaysUnlocked": true,
   "category": "distribution"
 }

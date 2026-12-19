@@ -5,7 +5,7 @@
   "bridgeReplacement": "undersand-bridge",
   "health": 30,
   "speed": 0.0525,
-  "displayedSpeed": 5.0,
+  "displayedSpeed": 7.5,
   "requirements": [
     "sand-fabric/1"
   ],

@@ -8,7 +8,7 @@
     "sand-fabric/5"
    ],
   "range": 3,
-  "transportTime": 12,
+  "transportTime": 8,
   "hasPower": false,
   "squareSprite": false,
   "category": "distribution",

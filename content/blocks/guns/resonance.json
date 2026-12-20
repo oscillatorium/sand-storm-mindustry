@@ -1,0 +1,62 @@
+{
+  "name": "Resonance Pulse Emitter",
+  "type": "LiquidTurret",
+  "size": 1,
+  "health": 225,
+  "reload": 45,
+  "range": 140,
+  "shootCone": 10,
+  "inaccuracy": 0,
+  "targetAir": true,
+  "targetGround": true,
+  "outlineColor": "602000",
+  "rotateSpeed": 2,
+  "extinguish": false,
+  "loopSound": "none",
+  "squareSprite": false,
+  "category": "turret",
+  "requirements": [
+    { "item": "quartz-resonator", "amount": 1 },
+    { "item": "pyrit", "amount": 20 },
+    { "item": "sand-fabric", "amount": 20 }
+  ],
+  "ammoTypes": {
+    "impulse": {
+      "type": "LightningBulletType",
+      "damage": 30,
+      "lightningLength": 22,
+      "lightningLengthRand": 4,
+      "lightningColor": "e8d174",
+      "hitSize": 6.0,
+      "hitEffect": "hitFlamePlasma",
+      "status": "resonance1",
+      "statusDuration": 80,
+      "ammoMultiplier": 0.26666668
+    }
+  },
+  "research": {
+    "parent": "desert-gun",
+    "requirements": [
+      { "item": "quartz-resonator", "amount": 100 },
+      { "item": "pyrit", "amount": 2000 },
+      { "item": "sand-fabric", "amount": 2000 }
+    ]
+  },
+  "drawer": {
+    "type": "DrawTurret",
+    "basePrefix": "sand-stormv2-",
+    "parts": [
+      {
+        "type": "RegionPart",
+        "suffix": "-bottom",
+        "under": true
+      },
+      {
+        "type": "RegionPart",
+        "suffix": "-resonator",
+        "progress": "warmup",
+        "moveY": 2.5
+      }
+    ]
+  }
+}

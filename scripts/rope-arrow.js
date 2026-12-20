@@ -11,7 +11,7 @@ Events.on(ContentInitEvent, () => {
 
             updateTile() {
                 if (this.current != null) {
-                    this.progress += this.edelta() / block.speed;
+                    this.progress += (this.edelta() / block.speed) * 2;
 
                     if (this.progress >= 1) {
                         let target = null;
@@ -57,8 +57,6 @@ Events.on(ContentInitEvent, () => {
                 }
             }
         });
-
-        Log.info("[sand-stormv2] Скрипт применён к: " + block.name);
     };
 
     setupCustomArrow("rope-arrow-left", "left");

@@ -1,0 +1,19 @@
+{
+  "type": "DuctRouter",
+  "name": "Rope Arrow: Sides",
+  "description": "Distributes items into two directions.",
+  "category": "distribution",
+  "health": 50,
+  "regionRotated1": 1,
+  "configurable": false,
+  "speed": 8,
+  "requirements": [
+    {"item": "sand-fabric", "amount": 3}
+  ],
+  "research": {
+    "parent": "rope-arrow",
+    "requirements": [
+      "sand-fabric/30"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "DuctRouter",
+  "name": "Rope Arrow: Forward Right",
+  "description": "Distributes incoming items to the right and forward.",
+  "category": "distribution",
+  "health": 50,
+  "regionRotated1": 1,
+  "configurable": false,
+  "speed": 8,
+  "requirements": [
+    {"item": "sand-fabric", "amount": 3}
+  ],
+  "research": {
+    "parent": "rope-arrow-right",
+    "requirements": [
+      "sand-fabric/30"
+    ]
+  }
+}

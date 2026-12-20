@@ -49,6 +49,7 @@ Events.on(ContentInitEvent, () => {
 
                         if (target != null) {
                             target.handleItem(this, this.current);
+                            this.items.remove(this.current, 1);
                             this.current = null;
                             this.progress = 0;
                         }

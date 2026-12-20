@@ -1,18 +1,19 @@
 {
   "type": "DuctRouter",
   "name": "Rope Arrow",
-	"description": "Distributes items into three directions. Can also sort items.",
+  "description": "Distributes items into three directions.",
   "category": "distribution",
   "health": 50,
-	"regionRotated1": 1,
-	"speed": 8,
+  "regionRotated1": 1,
+  "configurable": false,
+  "speed": 8,
   "requirements": [
-		{"item": "sand-fabric", "amount": 3}
+		  {"item": "sand-fabric", "amount": 3}
   ],
   "research": {
-  "parent": "rope-conveyor",
-  "requirements": [
-    "sand-fabric/30"
+    "parent": "rope-conveyor",
+    "requirements": [
+      "sand-fabric/30"
     ]
   }
 }

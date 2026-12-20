@@ -1,11 +1,11 @@
 {
   "type": "DuctRouter",
   "name": "Rope Arrow",
-	"description": "standard Router.",
+	"description": "Distributes items into three directions. Can also sort items.",
   "category": "distribution",
   "health": 50,
 	"regionRotated1": 1,
-	"speed": 12,
+	"speed": 8,
   "requirements": [
 		{"item": "sand-fabric", "amount": 3}
   ],

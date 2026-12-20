@@ -1,5 +1,6 @@
 {
-  "name": "Resonance Pulse Emitter",
+  "name": "Emitter",
+  "description": "Converts  an impulse into an electric arc, striking the enemy.",
   "type": "LiquidTurret",
   "size": 1,
   "health": 225,
@@ -10,9 +11,10 @@
   "targetAir": true,
   "targetGround": true,
   "outlineColor": "602000",
-  "rotateSpeed": 2,
+  "rotateSpeed": 3,
   "extinguish": false,
   "loopSound": "none",
+  "shootSound": "shootArc",
   "squareSprite": false,
   "category": "turret",
   "requirements": [

@@ -1,9 +1,10 @@
-// рекуре
+// обкуре
 require("mod/meta");
 require("environment/quick-sand-floor");
 require("units/DelayedBuilderAI");
 require("units/abound");
 require("undersand-bridge");
+require("rope-arrow");
 // жажом жиж жижа
 Events.on(ContentInitEvent, () => {
     const conv = Vars.content.block("sand-stormv2-rope-conveyor");

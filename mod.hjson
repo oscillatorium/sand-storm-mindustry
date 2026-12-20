@@ -40,6 +40,9 @@ collarise-mine
 bone-spike-trap
 rope-conveyor
 rope-arrow
+rope-arrow-sides
+rope-arrow-left
+rope-arrow-right
 undersand-bridge
 water-concentrator
 desert-drill
@@ -65,8 +68,8 @@ teg-generator
 undoym-wire
 impulse-converter
 impulse-deconverter
-Desert-factory
-geno-reconstructor
+shaper
+structurizer
 explosive-reconstructor
 desert-gun
 raider

@@ -1,0 +1,19 @@
+{
+  "type": "DuctRouter",
+  "name": "Rope Arrow: Right",
+  "description": "Turns the incoming flow to the right. Does not interact with the remaining sides.",
+  "category": "distribution",
+  "health": 50,
+  "regionRotated1": 1,
+  "configurable": false,
+  "speed": 8,
+  "requirements": [
+    {"item": "sand-fabric", "amount": 3}
+  ],
+  "research": {
+    "parent": "rope-arrow-sides",
+    "requirements": [
+      "sand-fabric/30"
+    ]
+  }
+}

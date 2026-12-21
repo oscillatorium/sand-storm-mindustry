@@ -41,7 +41,7 @@
       "buildingDamageMultiplier": 0.2,
       "reloadMultiplier": 2.2,
       "ammoMultiplier": 10,
-      "inaccuracy": 11,
+      "inaccuracy": 5,
       "status": "radiation2",
       "statusDuration": 300,
       "frontColor": "a5fc0d",
@@ -71,8 +71,8 @@
       "pierce": true,
       "pierceBuilding": false,
       "pierceCap": -1,
-      "frontColor": "dbc412",
-      "backColor": "dbc412",
+      "frontColor": "D96C00FF",
+      "backColor": "D96C00FF",
       "reloadMultiplier": 0.15,
       "buildingDamageMultiplier": 0.2,
       "intervalBullets": 1,
@@ -81,7 +81,7 @@
       "intervalBullet": {
         "type": "BasicBulletType",
         "damage": 17,
-        "status": "buried",
+        "status": "entangled",
         "statusDuration": 30,
         "speed": 0.034,
         "acceleration": 0.04,
@@ -92,8 +92,8 @@
         "pierce": true,
         "pierceBuilding": false,
         "pierceCap": 2,
-        "frontColor": "dbc412",
-        "backColor": "dbc412"
+        "frontColor": "D96C00FF",
+        "backColor": "D96C00FF"
       }
     },
     "quartz": {
@@ -152,6 +152,21 @@
         "frontColor": "ffffff",
         "backColor": "ffffff"
       }
+    },
+    "kyanite": {
+      "damage": 30,
+      "ammoMultiplier": 5,
+      "reloadMultiplier": 0.75,
+      "lifetime": 16,
+      "speed": 15,
+      "rangeChange": 40,
+      "buildingDamageMultiplier": 0.4,
+      "sprite": "sand-stormv2-starred-digon",
+      "frontColor": "3399ff",
+      "backColor": "3399ff",
+      "trailLength": 9,
+      "trailWidth": 3,
+      "trailColor": "3399ff",
     },
     "collarise": {
       "damage": 20,

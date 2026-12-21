@@ -14,7 +14,7 @@
   "shoot": {
     "type": "ShootBarrel",
     "shots": 1,
-    "shotDelay": 0,
+    "firstShotDelay": 30,
     "barrels": [
       0, -6, 0
     ]
@@ -46,7 +46,7 @@
       "damage": 10,
       "splashDamage": 100,
       "splashDamageRadius": 10,
-      "ammoMultiplier": 2,
+      "ammoMultiplier": 1,
       "lifetime": 60,
       "speed": 4,
       "width": 10,
@@ -64,7 +64,7 @@
       "damage": 10,
       "splashDamage": 75,
       "splashDamageRadius": 10,
-      "ammoMultiplier": 2,
+      "ammoMultiplier": 1,
       "lifetime": 60,
       "speed": 4,
       "width": 10,
@@ -75,24 +75,41 @@
       "hitEffect": "flakExplosion",
       "despawnEffect": "flakExplosion"
     },
-    "collarise": {
+    "kyanite": {
       "type": "ArtilleryBulletType",
       "damage": 10,
       "splashDamage": 100,
       "splashDamageRadius": 40,
-      "status": "blasted",
       "ammoMultiplier": 1,
       "lifetime": 60,
-      "frontColor": "AA4444",
-      "backColor": "884444",
-      "trailColor": "884444",
+      "frontColor": "3399FFFF",
+      "backColor": "3399FFFF",
+      "trailColor": "3399FFFF",
       "speed": 4,
       "width": 10,
       "height": 15,
       "shootEffect": "none",
       "smokeEffect": "none",
       "hitEffect": "flakExplosion",
-      "despawnEffect": "flakExplosion"
+      "despawnEffect": "flakExplosion",
+      "fragBullets": 9,
+      "fragVelocityMin": 1,
+      "fragSpread": 45,
+      "fragBullet": {
+        "type": "BasicBulletType",
+        "damage": 10,
+        "lifetime": 30,
+        "speed": 2,
+        "sprite": "sand-stormv2-starred-tetragon",
+        "homingPower": 1,
+        "homingDelay": 0,
+        "homingRange": 40,
+        "trailColor": "3399FFFF",
+        "frontColor": "3399FFFF",
+        "backColor": "3399FFFF",
+        "trailLength": 9,
+        "trailWidth": 3
+      }
     }
   },
   "requirements": [

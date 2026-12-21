@@ -163,9 +163,10 @@
       "rangeChange": 40,
       "buildingDamageMultiplier": 0.4,
       "sprite": "sand-stormv2-starred-tetragon",
+      "spin": 2,
       "homingPower": 1.5,
       "homingRange": 120,
-      "homingDelay": 
+      "homingDelay": 30,
       "frontColor": "3399ff",
       "backColor": "3399ff",
       "trailLength": 9,

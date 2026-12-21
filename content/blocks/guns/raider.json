@@ -164,14 +164,17 @@
       "buildingDamageMultiplier": 0.4,
       "sprite": "sand-stormv2-starred-tetragon",
       "spin": 2,
+      "drawSize": 8,
       "homingPower": 1.5,
       "homingRange": 120,
-      "homingDelay": 30,
+      "homingDelay": 0,
       "frontColor": "3399ff",
       "backColor": "3399ff",
       "trailLength": 9,
       "trailWidth": 3,
       "trailColor": "3399ff",
+      "despawnEffect": "none",
+      "hitEffect": "none"
     },
     "collarise": {
       "damage": 20,

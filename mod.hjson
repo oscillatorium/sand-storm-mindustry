@@ -1,8 +1,8 @@
 "name": "sand stormV2",
-"displayname": "[#e8d174[]]Сыншторм[[]]",
-"author": "Chmonya",
-"description": "This mod adds «Aridum» – a desert planet with fossil deposits and a touch of realistic chemistry and story. In fact, this is only one of 3 planets planned for the mod, but for now it's still in development. \n\n[accent[]]Mod author: Chmonya[[]] \n[accent[]]Content ideas: Xelirit, Chmonya[] \n[accent[]]Maps: Chmonya, Nikita, Great RITEG, Xelirit[[]] \n[accent[]]Sprites: Chmonya, Xelirit, Vexplay[[]] \n[accent[]]Code: Chmonya, Xelirit, Blehhhh cat[[]]\n[accent[]]Responsible for the mod: Xelirit[[]]",
-"subtitle": "[yellow[]]What?[[]]",
+"displayname": "[#e8d174[]]SonStorm[[]]",
+"author": "Chmonya\nResponsible for the mod: Xelirit",
+"description": "This mod adds «Aridum» - a distinctive, mysterious, deserted planet with fossil deposits and a touch of realistic chemistry and story. \n\n[accent[]]Mod author: Chmonya[[]] \n[accent[]]Content ideas: Xelirit, Chmonya[] \n[accent[]]Maps: Chmonya, Nikita, Great RITEG, Xelirit[[]] \n[accent[]]Sprites: Chmonya, Xelirit, Vexplay[[]] \n[accent[]]Code: Chmonya, Xelirit, Blehhhh cat[[]]",
+"subtitle": "[#e8d174[]]Rework![[]]",
 "version": "0.34-beta",
 "minGameVersion": "160",
 "hidden": false,
@@ -43,6 +43,8 @@ rope-arrow
 rope-arrow-sides
 rope-arrow-left
 rope-arrow-right
+rope-arrow-forward-left
+rope-arrow-forwaerd-right
 undersand-bridge
 water-concentrator
 desert-drill

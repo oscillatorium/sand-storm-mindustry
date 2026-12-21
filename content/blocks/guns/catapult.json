@@ -99,16 +99,20 @@
         "type": "BasicBulletType",
         "damage": 10,
         "lifetime": 30,
-        "speed": 2,
+        "speed": 3,
         "sprite": "sand-stormv2-starred-tetragon",
-        "homingPower": 1,
+        "spin": 2,
+        "drawSize": 8,
+        "homingPower": 0.05,
         "homingDelay": 0,
         "homingRange": 40,
         "trailColor": "3399FFFF",
         "frontColor": "3399FFFF",
         "backColor": "3399FFFF",
-        "trailLength": 9,
-        "trailWidth": 3
+        "trailLength": 10,
+        "trailWidth": 2,
+        "despawnEffect": "none",
+        "hitEffect": "none"
       }
     }
   },

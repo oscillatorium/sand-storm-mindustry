@@ -1,6 +1,6 @@
 "name": "sand stormV2",
 "displayname": "[#e8d174[]]SonStorm[[]]",
-"author": "Chmonya\nResponsible for the mod: Xelirit",
+"author": "Chmonya\n\n[gray[]]Responsible for the mod:[[]]\nXelirit",
 "description": "This mod adds «Aridum» - a distinctive, mysterious, deserted planet with fossil deposits and a touch of realistic chemistry and story. \n\n[accent[]]Mod author: Chmonya[[]] \n[accent[]]Content ideas: Xelirit, Chmonya[] \n[accent[]]Maps: Chmonya, Nikita, Great RITEG, Xelirit[[]] \n[accent[]]Sprites: Chmonya, Xelirit, Vexplay[[]] \n[accent[]]Code: Chmonya, Xelirit, Blehhhh cat[[]]",
 "subtitle": "[#e8d174[]]Rework![[]]",
 "version": "0.34-beta",
@@ -44,7 +44,7 @@ rope-arrow-sides
 rope-arrow-left
 rope-arrow-right
 rope-arrow-forward-left
-rope-arrow-forwaerd-right
+rope-arrow-forward-right
 undersand-bridge
 water-concentrator
 desert-drill

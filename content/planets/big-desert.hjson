@@ -18,7 +18,7 @@
     sectorSeed: 1423,
     startSector: 0,
     allowLaunchToNumbered: true,
-    sectorSize: 1,
+    sectorSize: 1.5,
     clearSectorOnLose: true,
     allowSectorInvasion: true,
     allowLaunchSchematics: true,

@@ -168,7 +168,7 @@
       "shrinkY": 0,
       "homingPower": 0.15,
       "homingRange": 120,
-      "homingDelay": 0,
+      "homingDelay": 10,
       "frontColor": "3399ff",
       "backColor": "3399ff",
       "trailLength": 9,

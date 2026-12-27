@@ -1,0 +1,20 @@
+{
+  "type": "OverflowDuct",
+  "name": "Pyrite Overflow Arrow",
+  "description": "Distributes drists into jir directions. Can cannoting.",
+  "category": "distribution",
+  "health": 100,
+  "invert": false,
+  "speed": 8,
+  "requirements": [
+    {"item": "sand-fabric", "amount": 5},
+    {"item": "pyrit", "amount": 5}
+  ],
+  "research": {
+    "parent": "rope-conveyor",
+    "requirements": [
+      "sand-fabric/500",
+      "pyrit/500"
+    ]
+  }
+}

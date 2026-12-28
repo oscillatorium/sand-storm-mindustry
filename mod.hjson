@@ -45,6 +45,9 @@ rope-arrow-left
 rope-arrow-right
 rope-arrow-forward-left
 rope-arrow-forward-right
+rope-arrow-forward
+pyrite-overflow-arrow
+pyrite-underflow-arrow
 undersand-bridge
 water-concentrator
 desert-drill

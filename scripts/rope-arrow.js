@@ -44,6 +44,9 @@ Events.on(ContentInitEvent, () => {
                         } else if (mode === "right") {
                             const cand = this.nearby(rightDir);
                             if (cand != null && cand.acceptItem(this, this.current)) target = cand;
+                        } else if (mode === "forward") {
+                            const cand = this.nearby(frontDir);
+                            if (cand != null && cand.acceptItem(this, this.current)) target = cand;
                         } else if (mode === "sides") {
                             target = pickAlternating(leftDir, rightDir);
                         } else if (mode === "forward-left") {
@@ -63,11 +66,12 @@ Events.on(ContentInitEvent, () => {
             }
         });
 
-        Log.info("[sand-stormv2] Всё будет хорошо: " + block.name);
+        Log.info("[sand-stormv2] Задистрибутивился: " + block.name);
     };
 
     setupCustomArrow("rope-arrow-left", "left");
     setupCustomArrow("rope-arrow-right", "right");
+    setupCustomArrow("rope-arrow-forward", "forward");
     setupCustomArrow("rope-arrow-sides", "sides");
     setupCustomArrow("rope-arrow-forward-left", "forward-left");
     setupCustomArrow("rope-arrow-forward-right", "forward-right");

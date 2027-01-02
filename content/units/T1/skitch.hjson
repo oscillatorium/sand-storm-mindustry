@@ -23,6 +23,7 @@
       "bullet": {
         "type": "BasicBulletType",
         "speed": 4,
+        "recoil": 8,
         "damage": 10,
         "frontColor": "60400d",
         "backColor": "402000"
